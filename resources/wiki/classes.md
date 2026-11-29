@@ -20,12 +20,12 @@ Your passive shows in **Magic > Active Effects** as **Class:** followed by the c
 
 | Class | Fights with | Major | Passive |
 | --- | --- | --- | --- |
-| Alchemist | Poisoned dagger and a healing hand | Alchemy | You harvest twice as many ingredients from plants. |
+| Alchemist | Poisoned dagger and a healing hand | Alchemy | Potions and poisons you make are 15% stronger. |
 | Arcanist | Spells in both hands | Alteration | Your armor spells and wards are 25% stronger. |
 | Barbarian | Battleaxe | Two-handed | Below half Health, your weapons deal 15% more damage. |
 | Dragonknight | Sword and flame | Heavy Armor | Your power attacks set foes ablaze, burning them for 10 points over 5 seconds. |
 | Juggernaut | Warhammer | Heavy Armor | You take 15% less damage while power attacking. |
-| Knight | Sword and shield | Smithing | You resist 10% of all incoming weapon and spell damage. |
+| Knight | Sword and shield | Smithing | You resist 10% of all incoming weapon and elemental damage. |
 | Necromancer | Spells in both hands | Conjuration | Spells that raise the dead cost 25% less. |
 | Nightblade | Dagger and Illusion | Sneak | Sneak attacks with one-handed weapons deal 50% more damage. |
 | Scout | Sword and shield, bow as a swap | Light Armor | Your Carry Weight is increased by 30, and you take half damage from falling. |
@@ -39,7 +39,7 @@ Your passive shows in **Magic > Active Effects** as **Class:** followed by the c
 
 *Hedge witch, herbalist, poisoner when the coin is right. You know which roots cure a fever and which ones stop a heart.*
 
-- **Passive:** You harvest twice as many ingredients from plants.
+- **Passive:** Potions and poisons you make are 15% stronger.
 - **Major:** Alchemy
 - **Minor:** One-handed, Restoration, Sneak, Speech
 - **Starting gear:** Brown Robes, Common Shoes, Iron Dagger, 3 Potions of Minor Healing, 2 Weak Poisons

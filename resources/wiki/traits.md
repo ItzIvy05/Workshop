@@ -17,9 +17,21 @@ Each trait shows in **Magic > Active Effects** as **Trait:** followed by its nam
 
 | Trait | Effect |
 | --- | --- |
+| Child of the Forest | Spriggans won't attack you, but you are 15% more vulnerable to fire. |
 | Close Combat | You deal 15% more damage with melee weapons and your fists, but 15% less damage with magic and other weapons. |
 | Dragon Ward | Your Fire, Frost and Shock resistances increase by 30% when facing a dragon, but are 15% weaker otherwise. |
+| Pack Mule | Your Carry Weight is increased by 75. |
+| Silver Tongue | Prices are 10% better when you buy and sell. |
 | Trollkin | Your Health Regeneration is increased by 50%, but your Fire Resistance is reduced by 25%. |
+
+## Child of the Forest
+
+*The old groves knew you before you knew yourself. The spriggans let you pass as one of their own, but every hearth fire feels a little too close.*
+
+- Spriggans treat you as a friend and won't attack you.
+- **-15%** Fire Resistance.
+
+> Only the spriggans themselves are friendly. The bears, wolves and other beasts that roam with them will still attack you.
 
 ## Close Combat
 
@@ -37,6 +49,19 @@ Each trait shows in **Magic > Active Effects** as **Trait:** followed by its nam
 - **-15%** Fire, Frost and Shock Resistance the rest of the time.
 
 > The bonus starts when a dragon enters combat with you and ends when that fight is over. A dragon that is only fighting your followers or the town guard doesn't count.
+
+## Pack Mule
+
+*You never met a load you would leave behind. Where others stop to sort their packs, you just shoulder it and keep walking.*
+
+- **+75** Carry Weight.
+
+## Silver Tongue
+
+*You can talk a merchant down and a buyer up in the same breath, and leave them both thanking you for it.*
+
+- Merchants sell to you for **10%** less.
+- Merchants buy from you for **10%** more.
 
 ## Trollkin
 
