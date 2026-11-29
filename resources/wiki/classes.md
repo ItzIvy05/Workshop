@@ -30,7 +30,7 @@ Your passive shows in **Magic > Active Effects** as **Class:** followed by the c
 | Nightblade | Dagger and Illusion | Sneak | Sneak attacks with one-handed weapons deal 50% more damage. |
 | Scout | Sword and shield, bow as a swap | Light Armor | Your Carry Weight is increased by 30, and you take half damage from falling. |
 | Sellsword | Sword and shield, bow as a swap | One-handed | Power attacks with one-handed weapons cost 25% less Stamina. |
-| Sorcerer | Spells in both hands | Destruction | Shock spells cost 15% less Magicka. |
+| Sorcerer | Spells in both hands | Destruction | Fire, frost and shock spells cost 10% less Magicka. |
 | Templar | Mace and Restoration | Restoration | Your Restoration spells heal 20% more. |
 | Thief | Dagger | Pickpocket | Your chance to pickpocket is 15% higher. |
 | Vigilant | Warhammer | Two-handed | Your weapons deal 20% more damage to undead, Daedra and werewolves. |
@@ -138,7 +138,7 @@ The Knight's armor depends on where you were born:
 
 *You bargained with powers older than the Empire. The storm answers when you call, and something else answers when you summon.*
 
-- **Passive:** Shock spells cost 15% less Magicka.
+- **Passive:** Fire, frost and shock spells cost 10% less Magicka.
 - **Major:** Destruction
 - **Minor:** Conjuration, Alteration, Restoration, Enchanting
 - **Starting gear:** Hooded Black Robes, Common Shoes, 2 Potions of Minor Magicka

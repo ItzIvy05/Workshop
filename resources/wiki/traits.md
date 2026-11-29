@@ -20,8 +20,13 @@ Each trait shows in **Magic > Active Effects** as **Trait:** followed by its nam
 | Child of the Forest | Spriggans won't attack you, but you are 15% more vulnerable to fire. |
 | Close Combat | You deal 15% more damage with melee weapons and your fists, but 15% less damage with magic and other weapons. |
 | Dragon Ward | Your Fire, Frost and Shock resistances increase by 30% when facing a dragon, but are 15% weaker otherwise. |
+| Duelist | Your one-handed weapons deal 15% more damage while your off hand is empty, but 15% less while it holds anything. |
+| Emberheart | Your fire spells are 15% stronger, but you take 15% more frost damage. |
+| Iceborn | Your frost spells are 15% stronger, but you take 15% more fire damage. |
 | Pack Mule | Your Carry Weight is increased by 75. |
 | Silver Tongue | Prices are 10% better when you buy and sell. |
+| Soulbound | You start with Bound Sword. Your bound weapons deal 20% more damage and last twice as long, but other weapons deal 20% less. |
+| Stormborn | Your shock spells are 15% stronger, but you take 15% more shock damage. |
 | Trollkin | Your Health Regeneration is increased by 50%, but your Fire Resistance is reduced by 25%. |
 
 ## Child of the Forest
@@ -50,6 +55,29 @@ Each trait shows in **Magic > Active Effects** as **Trait:** followed by its nam
 
 > The bonus starts when a dragon enters combat with you and ends when that fight is over. A dragon that is only fighting your followers or the town guard doesn't count.
 
+## Duelist
+
+*You learned the blade from a master who fought with one hand behind their back. Nothing in your off hand, nothing between you and the point.*
+
+- **+15%** damage with swords, war axes, maces and daggers while your left hand is empty.
+- **-15%** damage with swords, war axes, maces and daggers while your left hand holds a shield, torch, spell or second weapon.
+
+> Two-handed weapons, bows, crossbows and your fists are not affected.
+
+## Emberheart
+
+*There is a coal in your chest that never quite goes out. Your fire burns hotter for it, but the cold cuts deeper.*
+
+- **+15%** strength for your fire spells, staves and scrolls.
+- **-15%** Frost Resistance.
+
+## Iceborn
+
+*You were born to the long night and the frozen wind. Your frost bites harder, but flame finds you easily.*
+
+- **+15%** strength for your frost spells, staves and scrolls.
+- **-15%** Fire Resistance.
+
 ## Pack Mule
 
 *You never met a load you would leave behind. Where others stop to sort their packs, you just shoulder it and keep walking.*
@@ -62,6 +90,24 @@ Each trait shows in **Magic > Active Effects** as **Trait:** followed by its nam
 
 - Merchants sell to you for **10%** less.
 - Merchants buy from you for **10%** more.
+
+## Soulbound
+
+*Steel rusts and breaks and gets left behind. The blade you call from Oblivion is always sharp, always there, and answers to no smith.*
+
+- You start with the **Bound Sword** spell.
+- **+20%** damage with bound weapons.
+- Bound weapon spells last **twice** as long.
+- **-20%** damage with every other weapon.
+
+> Every bound weapon counts, including bound bows and bound weapons added by other spells. Your fists are not affected.
+
+## Stormborn
+
+*The storm knows your name and answers when you call, but it never forgets that it was there first.*
+
+- **+15%** strength for your shock spells, staves and scrolls.
+- **-15%** Shock Resistance.
 
 ## Trollkin
 
