@@ -17,6 +17,21 @@
       ]
     },
     {
+      "title": "Gameplay",
+      "chapters": [
+        {
+          "id": "classes",
+          "title": "Classes",
+          "file": "classes.md"
+        },
+        {
+          "id": "traits",
+          "title": "Traits",
+          "file": "traits.md"
+        }
+      ]
+    },
+    {
       "title": "Linux",
       "chapters": [
         {
