@@ -23,13 +23,16 @@ Your passive shows in **Magic > Active Effects** as **Class:** followed by the c
 | Alchemist | Poisoned dagger and a healing hand | Alchemy | Potions and poisons you make are 15% stronger. |
 | Arcanist | Spells in both hands | Alteration | Your armor spells and wards are 25% stronger. |
 | Barbarian | Battleaxe | Two-handed | Below half Health, your weapons deal 15% more damage. |
+| Deadeye | Crossbow | Archery | Crossbow bolts deal up to 30% more damage at long range, doubled against targets who haven't spotted you. |
 | Dragonknight | Sword and flame | Heavy Armor | Your power attacks set foes ablaze, burning them for 10 points over 5 seconds. |
+| Huntsman | Bow and dagger | Archery | Your weapons deal 20% more damage to animals. |
 | Juggernaut | Warhammer | Heavy Armor | You take 15% less damage while power attacking. |
 | Knight | Sword and shield | Smithing | You resist 10% of all incoming weapon and elemental damage. |
 | Necromancer | Spells in both hands | Conjuration | Spells that raise the dead cost 25% less. |
 | Nightblade | Dagger and Illusion | Sneak | Sneak attacks with one-handed weapons deal 50% more damage. |
 | Scout | Sword and shield, bow as a swap | Light Armor | Your Carry Weight is increased by 30, and you take half damage from falling. |
 | Sellsword | Sword and shield, bow as a swap | One-handed | Power attacks with one-handed weapons cost 25% less Stamina. |
+| Skirmisher | Long bow and dagger | Archery | Bows deal 20% more damage to targets 7 to 28 meters away. |
 | Sorcerer | Spells in both hands | Destruction | Fire, frost and shock spells cost 10% less Magicka. |
 | Templar | Mace and Restoration | Restoration | Your Restoration spells heal 20% more. |
 | Thief | Dagger | Pickpocket | Your chance to pickpocket is 15% higher. |
@@ -63,6 +66,23 @@ Your passive shows in **Magic > Active Effects** as **Class:** followed by the c
 - **Minor:** Light Armor, Archery, Smithing, Sneak
 - **Starting gear:** Hide Armor, Hide Boots, Hide Bracers, Hide Helmet, Steel Battleaxe
 
+## Deadeye
+
+*You wait on the ridge until the wind is right and the mark is far from help. One bolt, one breath, and they never knew where it came from.*
+
+- **Passive:** Crossbow bolts deal more damage the farther the target is, and twice the bonus against targets who haven't spotted you.
+- **Major:** Archery
+- **Minor:** Sneak, Light Armor, Smithing, Alchemy
+- **Starting gear:** Steel Crossbow, 24 Steel Bolts, Leather Armor, Leather Boots, Leather Bracers, Leather Helmet, Iron Dagger
+
+| Distance | Bonus | Unseen |
+| --- | --- | --- |
+| 20 to 40 meters | +10% | +20% |
+| 40 to 60 meters | +20% | +40% |
+| 60 meters and beyond | +30% | +60% |
+
+> Only crossbows get the bonus. "Unseen" uses the same test as a sneak attack, so the unseen bonus stacks with your sneak attack damage.
+
 ## Dragonknight
 
 *Heir to the Akaviri way of war, you fight with steel in one hand and fire in the other, as the old dragon slayers did.*
@@ -71,6 +91,15 @@ Your passive shows in **Magic > Active Effects** as **Class:** followed by the c
 - **Major:** Heavy Armor
 - **Minor:** One-handed, Destruction, Restoration, Smithing
 - **Starting gear:** Banded Iron Armor, Iron Boots, Iron Gauntlets, Iron Helmet, Steel Sword
+
+## Huntsman
+
+*You grew up on venison and pelts, reading tracks in the snow before you could read a page. Wolf, bear or sabre cat, you know where to put the arrow.*
+
+- **Passive:** Your weapons deal 20% more damage to animals.
+- **Major:** Archery
+- **Minor:** Sneak, Light Armor, One-handed, Alchemy
+- **Starting gear:** Hunting Bow, 24 Iron Arrows, Hide Armor, Hide Boots, Hide Bracers, Hide Helmet, Iron Dagger
 
 ## Juggernaut
 
@@ -133,6 +162,17 @@ The Knight's armor depends on where you were born:
 - **Major:** One-handed
 - **Minor:** Block, Light Armor, Archery, Speech
 - **Starting gear:** Hunting Bow, 24 Iron Arrows, Studded Armor, Leather Boots, Leather Bracers, Leather Helmet, Steel Sword, Hide Shield
+
+## Skirmisher
+
+*You never stand still long enough to be hit. Loose, step, loose again, always close enough to see their eyes and never close enough for their steel.*
+
+- **Passive:** Bows deal 20% more damage to targets 7 to 28 meters away.
+- **Major:** Archery
+- **Minor:** Light Armor, One-handed, Sneak, Smithing
+- **Starting gear:** Long Bow, 24 Iron Arrows, Leather Armor, Leather Boots, Leather Bracers, Leather Helmet, Steel Dagger
+
+> Crossbows don't get the bonus.
 
 ## Sorcerer
 
