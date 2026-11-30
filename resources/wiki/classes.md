@@ -23,7 +23,7 @@ Your passive shows in **Magic > Active Effects** as **Class:** followed by the c
 | Alchemist | Poisoned dagger and a healing hand | Alchemy | Potions and poisons you make are 15% stronger. |
 | Arcanist | Spells in both hands | Alteration | Your armor spells and wards are 25% stronger. |
 | Barbarian | Battleaxe | Two-handed | Below half Health, your weapons deal 15% more damage. |
-| Deadeye | Crossbow | Archery | Crossbow bolts deal up to 30% more damage at long range, and 5% more against targets who haven't spotted you. |
+| Deadeye | Crossbow | Archery | The farther your crossbow bolt flies, the harder it hits: up to 30% more damage, and 5% more if the target hasn't spotted you. |
 | Dragonknight | Sword and flame | Heavy Armor | Your power attacks set foes ablaze, burning them for 10 points over 5 seconds. |
 | Huntsman | Bow and dagger | Archery | Your weapons deal 20% more damage to animals. |
 | Juggernaut | Warhammer | Heavy Armor | You take 15% less damage while power attacking. |
@@ -70,7 +70,7 @@ Your passive shows in **Magic > Active Effects** as **Class:** followed by the c
 
 *You wait on the ridge until the wind is right and the mark is far from help. One bolt, one breath, and they never knew where it came from.*
 
-- **Passive:** Crossbow bolts deal more damage the farther the target is, and 5% more against targets who haven't spotted you.
+- **Passive:** The farther your crossbow bolt flies, the harder it hits: 10% more damage at 20 meters, 20% at 40 and 30% at 60. If the target hasn't spotted you, it takes 5% more.
 - **Major:** Archery
 - **Minor:** Sneak, Light Armor, Smithing, Alchemy
 - **Starting gear:** Steel Crossbow, 24 Steel Bolts, Leather Armor, Leather Boots, Leather Bracers, Leather Helmet, Iron Dagger
@@ -100,6 +100,8 @@ Your passive shows in **Magic > Active Effects** as **Class:** followed by the c
 - **Major:** Archery
 - **Minor:** Sneak, Light Armor, One-handed, Alchemy
 - **Starting gear:** Hunting Bow, 24 Iron Arrows, Hide Armor, Hide Boots, Hide Bracers, Hide Helmet, Iron Dagger
+
+> Animals include wolves, bears, sabre cats, deer, skeevers, mudcrabs, horkers, mammoths and slaughterfish, as well as trolls, frostbite spiders and chaurus.
 
 ## Juggernaut
 
