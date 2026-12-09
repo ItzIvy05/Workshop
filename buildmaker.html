@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>document.documentElement.classList.add('js')</script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0d0d0d">
+
+  <title>Lumina Build Maker</title>
+  <meta name="description" content="Plan a Lumina character: race, birth sign, deity and perks, then share it as a build code.">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Lumina Build Maker">
+  <meta property="og:description" content="Plan a Lumina character: race, birth sign, deity and perks, then share it as a build code.">
+  <meta property="og:url" content="https://itzivy05.github.io/SkyGround/buildmaker.html">
+  <meta property="og:image" content="https://itzivy05.github.io/SkyGround/resources/lumina/cover.jpg">
+  <link rel="icon" type="image/x-icon" href="resources/ico.ico">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style/site.css">
+  <link rel="stylesheet" href="style/buildmaker.css">
+  <script src="scripts/ui.js" defer></script>
+</head>
+<body style="--accent:#86C06C;">
+
+  <header class="site-nav">
+    <a href="index.html" class="brand">Ivy's <span>Workshop</span></a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="readme.html">Read Me</a>
+      <a href="wiki.html">Wiki</a>
+      <a href="buildmaker.html" class="active">Build Maker</a>
+      <a href="modlist.html">Load Order</a>
+      <div class="nav-drop">
+        <a href="updates.html">Updates<svg class="nav-chev" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></a>
+        <div class="nav-drop-menu">
+          <a href="updates.html">Update Notes</a>
+          <a href="changelog.html">Full Changelog</a>
+        </div>
+      </div>
+      <a href="index.html#gallery">Gallery</a>
+      <a href="supporters.html">Supporters</a>
+      <a href="https://discord.gg/GgkPMBMTrS" target="_blank" rel="noopener" class="pill">Discord</a>
+    </nav>
+    <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false">
+      <svg class="ico-open" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      <svg class="ico-close" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+  </header>
+
+  <main class="bm-landing">
+    <h1 class="bm-landing-title">Build Maker</h1>
+    <p class="bm-landing-sub">Plan a character before you play: race, birth sign, deity and perks.</p>
+    <button class="btn btn-primary bm-start" id="bm-start" type="button" disabled>Start Build Maker</button>
+  </main>
+
+  <div class="bm" id="bm" hidden>
+    <div class="bm-top">
+      <h2 class="bm-h1">Build Maker</h2>
+      <ol class="bm-steps" id="bm-steps"></ol>
+      <div class="bm-tools">
+        <button class="bm-link-btn" id="bm-share-btn" type="button" aria-expanded="false">Share</button>
+        <div class="bm-next" id="bm-next"></div>
+        <button class="bm-close" id="bm-close" type="button" aria-label="Close Build Maker">
+          <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+        </button>
+      </div>
+      <div class="bm-share" id="bm-share" hidden>
+        <label class="bm-field-label" for="bm-code-out">Your build code</label>
+        <div class="bm-code-row">
+          <input class="bm-code" id="bm-code-out" type="text" readonly spellcheck="false">
+          <button class="btn btn-ghost" id="bm-copy" type="button">Copy</button>
+        </div>
+        <label class="bm-field-label" for="bm-code-in">Open a build code</label>
+        <div class="bm-code-row">
+          <input class="bm-code" id="bm-code-in" type="text" maxlength="256" spellcheck="false" autocomplete="off">
+          <button class="btn btn-primary" id="bm-open" type="button">Open</button>
+        </div>
+        <p class="bm-code-err" id="bm-code-err" role="alert"></p>
+      </div>
+    </div>
+    <div class="bm-stage" id="bm-stage"></div>
+  </div>
+
+  <footer class="site-footer">
+    &copy; 2025-2026 Ivy's Workshop, Lumina.
+  </footer>
+
+  <script src="scripts/buildmaker.js" defer></script>
+
+</body>
+</html>

@@ -32,7 +32,7 @@
 
 - The quest is disabled, and the armor it placed in the world is gone.
 - The crafting recipe has been adjusted, so the armor can be crafted without completing the quest.
-- Thalmor wear it as often as Elven armor.
+- The armor turns up wherever Elven armor does, and Thalmor wear it as often as Elven armor.
 - The armor is rated like Elven.
 
 ## Iron Plate

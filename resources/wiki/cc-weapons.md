@@ -8,12 +8,12 @@ Handled by **CC Staves - Mysticism Consistency Patch**, which keeps the Creation
 
 Handled by multiple mods, plus my own changes yoinked from Requiem SkyGround.
 
-- High-level Vigilants of Stendarr carry either Steel or Silver Crossbows.
-- You may sometimes find Silver Crossbows carried by the Silver Hand.
-- You may sometimes find Imperial Crossbows carried by Imperial Soldiers.
-- You may sometimes find Orcish Crossbows carried by Stronghold Orcs.
-- Dwarven Crossbows can rarely be found in Dwarven dungeons.
-- The Fletcher in Solitude occasionally sells military surplus crossbows.
+- Every crossbow turns up wherever a bow of its material does, at the same level: in loot, at blacksmiths and in the hands of archers.
+- Imperial and Silver Crossbows count as Steel. Elven, Orcish, Nordic, Glass, Ebony, Stalhrim, Daedric and Dragonbone Crossbows count as their own material.
+- High-tier crossbows only appear where a bow of the same material already does, so they stay as rare as those bows.
+- Each crossbow comes with 12 bolts. Orcish and Silver Crossbows come with matching bolts, the rest with Steel Bolts.
+- Draugr never carry crossbows.
+- Enhanced crossbows are crafted only.
 - Crossbow stats are rebalanced for consistency with Kachuck.
 
 ## Fangs of Solitude - Dawnfang and Duskfang Reintegration
