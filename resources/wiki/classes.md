@@ -1,215 +1,190 @@
 # Classes
 
-Your class is who you were before the road brought you here. It shapes your starting skills, the gear on your back and one passive that stays with you for the whole journey.
+Your class is who you were before the road brought you here. It sets your starting skills, puts a starting kit on your back, and grants a permanent passive that shapes how you fight.
 
 ## Choosing a Class
 
-You pick your class in the start-up menu that opens after character creation. You get one class, and it can't be changed later.
+You pick your class in the start-up menu that opens after character creation. **Knight** is selected by default; you choose one class and it cannot be changed later.
 
 When you press **Begin**:
 
 - Your **Major** skill starts at **20**.
 - Your four **Minor** skills start at **15**.
-- **Every other skill starts at 10.** Your race no longer sets your starting skills; your class does.
-- You receive the class's starting gear, and it is equipped right away.
-- Some classes also start with spells.
+- **Every other skill starts at 10.** Class skills set your starting skill levels at character creation instead of your race's starting bonuses.
+- You receive the class's starting gear, equipped right away.
+- Caster and hybrid classes also start with a spell.
 
-Your passive shows in **Magic > Active Effects** as **Class:** followed by the class name.
+Your class passive appears in **Magic > Active Effects** as **Class:** followed by the class name, and in the **Class & Bestiary** page under **Lumina**.
 
 ## At a Glance
 
-| Class | Fights with | Major | Passive |
+| Class | Fights with | Major (20) | Passive |
 | --- | --- | --- | --- |
-| Alchemist | Poisoned dagger and a healing hand | Alchemy | Potions and poisons you make are 15% stronger. |
-| Arcanist | Spells in both hands | Alteration | Your armor spells and wards are 25% stronger. |
-| Barbarian | Battleaxe | Two-handed | Below half Health, your weapons deal 15% more damage. |
-| Deadeye | Crossbow | Archery | The farther your crossbow bolt flies, the harder it hits: up to 30% more damage, and 5% more if the target hasn't spotted you. |
-| Dragonknight | Sword and flame | Heavy Armor | Your power attacks set foes ablaze, burning them for 10 points over 5 seconds. |
-| Huntsman | Bow and dagger | Archery | Your weapons deal 20% more damage to animals. |
-| Juggernaut | Warhammer | Heavy Armor | You take 15% less damage while power attacking. |
-| Knight | Sword and shield | Smithing | You resist 10% of all incoming weapon and elemental damage. |
-| Necromancer | Spells in both hands | Conjuration | Spells that raise the dead cost 25% less. |
-| Nightblade | Dagger and Illusion | Sneak | Sneak attacks with one-handed weapons deal 50% more damage. |
-| Scout | Sword and shield, bow as a swap | Light Armor | Your Carry Weight is increased by 30, and you take half damage from falling. |
-| Sellsword | Sword and shield, bow as a swap | One-handed | Power attacks with one-handed weapons cost 25% less Stamina. |
-| Skirmisher | Long bow and dagger | Archery | Bows deal 20% more damage to targets 7 to 28 meters away. |
-| Sorcerer | Spells in both hands | Destruction | Fire, frost and shock spells cost 10% less Magicka. |
-| Templar | Mace and Restoration | Restoration | Your Restoration spells heal 20% more. |
-| Thief | Dagger | Pickpocket | Your chance to pickpocket is 15% higher. |
-| Vigilant | Warhammer | Two-handed | Your weapons deal 20% more damage to undead, Daedra and werewolves. |
+| Corpsewright | Raised undead and Destruction | Conjuration | Conjured and reanimated undead gain +50 Health. When slain or hit by your power attacks or Destruction spells, they explode for 40 to 110 Magic damage (by Conjuration) to foes within 12 ft, restoring 25 Magicka and +1 racial momentum (3s cooldown). |
+| Deadeye | Crossbow | Archery | Crossbows ignore 30% armour, gain +15% critical chance, and deal +15% damage at 12 to 25m or +30% beyond 25m (+10% more while undetected). Crossbow critical hits or shots landed beyond 12m grant +1 racial momentum (3s cooldown). |
+| Druid | Alteration, Restoration, and axe | Alteration | Wild animals and Spriggans stay peaceful unless provoked, and harvested flora yields +50% ingredients (or bonus beast meat for Green Pact Bosmer). Armour and Healing spells cost 15% less and grant a 10s ward dealing 20 Poison damage to melee attackers. |
+| Knight | Sword and shield | Heavy Armor | Blocking mitigates 25% more weapon and damaging spell damage. Blocking a weapon or spell hit increases your melee weapon damage by 25% for 5s and grants +1 racial momentum (3s cooldown). |
+| Nightblade | Dagger and Illusion | Sneak | Illusion spells cost 25% less Magicka and One-Handed sneak attacks deal +40% damage. Slaying an enemy turns you invisible with +20% movement speed for 4s and grants +1 racial momentum (12s cooldown). |
+| Reaver | Greatsword and flame | Two-handed | Weapon attacks and Destruction spells deal +25% damage to bleeding, burning, poisoned, or feared foes. Below 40% Health (or for 10s after a crisis surge), hits restore 10 Stamina and pause racial momentum decay for 2s (1s cooldown). |
+| Skirmisher | Bow at midrange | Archery | Wearing a Light Armour cuirass (no Heavy Armour) grants +20% movement speed while drawing a bow. Bow hits at 7 to 28m deal +25% damage, gain +15% critical chance, restore 12 Stamina, and grant +1 racial momentum (3s cooldown). |
+| Sorcerer | Elemental Destruction | Destruction | Destruction spells cost 15% less Magicka. Hitting an enemy with two different elements (Fire, Frost, or Shock) within 6s boosts your damaging spells by +25% for 5s, restores 15 Magicka, and grants +1 racial momentum (3s cooldown). |
+| Spellbreaker | Mace, shield, and ward | Block | Interrupting an enemy spellcast or power attack drains 25% of their current Magicka and Stamina, grants +1 racial momentum, and increases the damage of your next weapon hit or spell within 4s by +25% (3s cooldown). |
+| Vigilant | Warhammer, ward, and Restoration | Two-handed | Permanently sworn to Stendarr (40% Favour). +15% Magic Resist; vs undead, Daedra, vampires, and werewolves: +25% weapon/Restoration damage, +20 Sun on power attacks (and 35 Magicka drain vs casters), and +1 momentum on block/kill (3s cooldown). |
+| Warden | Bow and war axe | One-handed | Hitting an enemy at range or with a spell and following up in melee within 6s (or melee into ranged/spell) grants +20% weapon and spell damage, +15% critical chance for 6s, and +1 racial momentum (4s cooldown per target). |
+| Witcher | Silver sword and poisons | Alchemy | Silver weapons deal +20% damage and applied poisons last +2 hits. Slaying 10 / 35 / 75 foes in each of 7 monster families permanently grants +10% crit chance, +15% weapon damage (+1 momentum on kill), and 15% less physical damage taken vs that family. |
 
-## Alchemist
+## Corpsewright
 
-*Hedge witch, herbalist, poisoner when the coin is right. You know which roots cure a fever and which ones stop a heart.*
+*You shape bone and grave-ash like clay, raising servants meant to shatter in a single blast of dark magicka.*
 
-- **Passive:** Potions and poisons you make are 15% stronger.
-- **Major:** Alchemy
-- **Minor:** One-handed, Restoration, Sneak, Speech
-- **Starting gear:** Brown Robes, Common Shoes, Iron Dagger, 3 Potions of Minor Healing, 2 Weak Poisons
+- **Passive:** Conjured and reanimated undead gain +50 Health. When slain or hit by your power attacks or Destruction spells, they explode for 40 to 110 Magic damage (by Conjuration) to foes within 12 ft, restoring 25 Magicka and +1 racial momentum (3s cooldown).
+- **Major (20):** Conjuration
+- **Minor (15):** Destruction, Alteration, Enchanting, Alchemy
+- **Starting gear:** Necromancer Robes, Necromancer Boots, Iron Dagger, Petty Soul Gem
+- **Starting spells:** Raise Zombie
 
-## Arcanist
+| Conjuration skill | Explosion damage |
+| --- | --- |
+| Below 40 | 40 Magic damage |
+| 40 to 74 | 75 Magic damage |
+| 75 and above | 110 Magic damage |
 
-*You read what the College keeps locked away, and some of it read you back. Your wards hold where others shatter.*
-
-- **Passive:** Your armor spells and wards are 25% stronger.
-- **Major:** Alteration
-- **Minor:** Destruction, Illusion, Restoration, Enchanting
-- **Starting gear:** Hooded Blue Robes, Common Shoes, 2 Potions of Minor Magicka
-- **Starting spells:** Oakflesh, Lesser Ward
-
-## Barbarian
-
-*Born where winter kills the weak, you settle quarrels with an axe and fear nothing but a slow death.*
-
-- **Passive:** Below half Health, your weapons deal 15% more damage.
-- **Major:** Two-handed
-- **Minor:** Light Armor, Archery, Smithing, Sneak
-- **Starting gear:** Hide Armor, Hide Boots, Hide Bracers, Hide Helmet, Steel Battleaxe
+> Explosions hit hostile enemies within 12 ft and are reduced by Magic Resistance. Allied followers are not harmed.
 
 ## Deadeye
 
-*You wait on the ridge until the wind is right and the mark is far from help. One bolt, one breath, and they never knew where it came from.*
+*You hold your breath on the ridge until the shot is certain, sending steel straight through plate from afar.*
 
-- **Passive:** The farther your crossbow bolt flies, the harder it hits: 10% more damage at 20 meters, 20% at 40 and 30% at 60. If the target hasn't spotted you, it takes 5% more.
-- **Major:** Archery
-- **Minor:** Sneak, Light Armor, Smithing, Alchemy
-- **Starting gear:** Steel Crossbow, 24 Steel Bolts, Leather Armor, Leather Boots, Leather Bracers, Leather Helmet, Iron Dagger
+- **Passive:** Crossbows ignore 30% armour, gain +15% critical chance, and deal +15% damage at 12 to 25m or +30% beyond 25m (+10% more while undetected). Crossbow critical hits or shots landed beyond 12m grant +1 racial momentum (3s cooldown).
+- **Major (20):** Archery
+- **Minor (15):** Sneak, Light Armor, Smithing, Alchemy
+- **Starting gear:** Leather Armor, Leather Boots, Leather Bracers, Crossbow, 24 Steel Bolts
 
-| Distance | Bonus | Unseen |
+| Distance | Detected bonus | Undetected bonus |
 | --- | --- | --- |
-| 20 to 40 meters | +10% | +15% |
-| 40 to 60 meters | +20% | +25% |
-| 60 meters and beyond | +30% | +35% |
+| 12 to 25m | +15% | +25% |
+| Beyond 25m | +30% | +40% |
 
-> Only crossbows get the bonus. A target counts as unseen whenever your shot would count as a sneak attack.
+> Only crossbows gain the armour penetration, critical chance, range bonuses, and racial momentum trigger.
 
-## Dragonknight
+## Druid
 
-*Heir to the Akaviri way of war, you fight with steel in one hand and fire in the other, as the old dragon slayers did.*
+*You walk the wild trails as kin to beast and root, turning living bark and forest venom to your defence.*
 
-- **Passive:** Your power attacks set foes ablaze, burning them for 10 points over 5 seconds. Fire Resistance reduces the burn.
-- **Major:** Heavy Armor
-- **Minor:** One-handed, Destruction, Restoration, Smithing
-- **Starting gear:** Banded Iron Armor, Iron Boots, Iron Gauntlets, Iron Helmet, Steel Sword
+- **Passive:** Wild animals and Spriggans stay peaceful unless provoked, and harvested flora yields +50% ingredients (or bonus beast meat for Green Pact Bosmer). Armour and Healing spells cost 15% less and grant a 10s ward dealing 20 Poison damage to melee attackers.
+- **Major (20):** Alteration
+- **Minor (15):** Alchemy, Restoration, Light Armor, Speech
+- **Starting gear:** Hide Armor, Hide Boots, Hide Bracers, Iron War Axe
+- **Starting spells:** Oakflesh
 
-## Huntsman
-
-*You grew up on venison and pelts, reading tracks in the snow before you could read a page. Wolf, bear or sabre cat, you know where to put the arrow.*
-
-- **Passive:** Your weapons deal 20% more damage to animals.
-- **Major:** Archery
-- **Minor:** Sneak, Light Armor, One-handed, Alchemy
-- **Starting gear:** Hunting Bow, 24 Iron Arrows, Hide Armor, Hide Boots, Hide Bracers, Hide Helmet, Iron Dagger
-
-> Animals include wolves, bears, sabre cats, deer, skeevers, mudcrabs, horkers, mammoths and slaughterfish, as well as trolls, frostbite spiders and chaurus.
-
-## Juggernaut
-
-*You do not dodge and you do not yield. Iron on your back and a hammer in your hands, you walk into the line and break it.*
-
-- **Passive:** You take 15% less damage while power attacking.
-- **Major:** Heavy Armor
-- **Minor:** Two-handed, Block, Smithing, Alchemy
-- **Starting gear:** Iron Armor, Iron Boots, Iron Gauntlets, Iron Helmet, Iron Warhammer
+> Peaceful creatures include wolves, bears, sabre cats, skeevers, frostbite spiders, horkers, mammoths, foxes, goats, slaughterfish, wild predators and prey, and Spriggans. If you play a Bosmer bound by the Green Pact, the +50% foraging bonus shifts to a 50% chance for extra raw meat or an animal ingredient on slain beasts.
 
 ## Knight
 
-*Sworn to a lord or a knightly order, you were taught that steel is only as true as the hand that tends it. Your armor stays whole, your blade stays keen, and your word stays kept.*
+*You meet the enemy's weight behind raised steel, holding the line until your counterstroke breaks their guard.*
 
-- **Passive:** You resist 10% of all incoming weapon damage, and 10% of incoming fire, frost and shock damage.
-- **Major:** Smithing
-- **Minor:** One-handed, Block, Heavy Armor, Speech
+- **Passive:** Blocking mitigates 25% more weapon and damaging spell damage. Blocking a weapon or spell hit increases your melee weapon damage by 25% for 5s and grants +1 racial momentum (3s cooldown).
+- **Major (20):** Heavy Armor
+- **Minor (15):** One-handed, Block, Smithing, Speech
+- **Starting gear:** Iron Armor, Iron Boots, Iron Gauntlets, Banded Iron Shield, Iron Sword
 
-The Knight's armor depends on where you were born:
-
-| Race | Starting gear |
-| --- | --- |
-| Nord | Steel Armor, Steel Shin Boots, Steel Imperial Gauntlets, Steel Horned Helmet, Steel Shield, Steel Sword |
-| Imperial | Imperial Soldier's Armor, Imperial Boots, Imperial Bracers, Imperial Helmet, Imperial Heavy Shield, Imperial Sword |
-| Everyone else | Steel Armor, Steel Cuffed Boots, Steel Nordic Gauntlets, Steel Helmet, Steel Shield, Steel Sword |
-
-## Necromancer
-
-*Shunned by the temples and hunted by the Vigil, you speak to the dead and they answer.*
-
-- **Passive:** Spells that raise the dead cost 25% less.
-- **Major:** Conjuration
-- **Minor:** Destruction, Alteration, Enchanting, Alchemy
-- **Starting gear:** Necromancer Robes, Necromancer Boots, Iron Dagger
-- **Starting spells:** Raise Zombie
+> Knight is the default class selection in character creation. The +25% melee riposte applies to all melee weapons (excluding bows and staves).
 
 ## Nightblade
 
-*Morag Tong or something older, you strike from the shadow and are gone before the body falls.*
+*You step from shadow with whispered glamour and quiet steel, vanishing again before your quarry hits stone.*
 
-- **Passive:** Sneak attacks with one-handed weapons deal 50% more damage.
-- **Major:** Sneak
-- **Minor:** One-handed, Light Armor, Illusion, Alchemy
-- **Starting gear:** Leather Armor, Leather Boots, Leather Bracers, Leather Helmet, Steel Dagger, 2 Weak Poisons
+- **Passive:** Illusion spells cost 25% less Magicka and One-Handed sneak attacks deal +40% damage. Slaying an enemy turns you invisible with +20% movement speed for 4s and grants +1 racial momentum (12s cooldown).
+- **Major (20):** Sneak
+- **Minor (15):** One-handed, Light Armor, Illusion, Alchemy
+- **Starting gear:** Leather Armor, Leather Boots, Leather Bracers, Steel Dagger
+- **Starting spells:** Fury
 
-## Scout
+> The 4s invisibility and +20% movement speed trigger on direct player kills of enemies.
 
-*You ride ahead of the column and map the roads others fear to walk. You carry what you need and nothing slows you down.*
+## Reaver
 
-- **Passive:** Your Carry Weight is increased by 30, and you take half damage from falling.
-- **Major:** Light Armor
-- **Minor:** One-handed, Block, Archery, Sneak
-- **Starting gear:** Hunting Bow, 24 Iron Arrows, Leather Armor, Leather Boots, Leather Bracers, Leather Helmet, Iron Sword, Hide Shield
+*You carve through bleeding, burning lines, drawing fresh breath from wounds that would fell another.*
 
-## Sellsword
+- **Passive:** Weapon attacks and Destruction spells deal +25% damage to bleeding, burning, poisoned, or feared foes. Below 40% Health (or for 10s after a crisis surge), hits restore 10 Stamina and pause racial momentum decay for 2s (1s cooldown).
+- **Major (20):** Two-handed
+- **Minor (15):** Heavy Armor, Destruction, Restoration, Smithing
+- **Starting gear:** Banded Iron Armor, Iron Boots, Iron Gauntlets, Iron Greatsword
+- **Starting spells:** Flames
 
-*Your blade answers to coin, not crowns. Sword and shield for the close work, a bow for when the pay is good enough to keep your distance.*
-
-- **Passive:** Power attacks with one-handed weapons cost 25% less Stamina.
-- **Major:** One-handed
-- **Minor:** Block, Light Armor, Archery, Speech
-- **Starting gear:** Hunting Bow, 24 Iron Arrows, Studded Armor, Leather Boots, Leather Bracers, Leather Helmet, Steel Sword, Hide Shield
+> The +25% bonus tracks fire damage, poisons, bleed effects over time, Fear spells, and racial dread effects. The low-Health Stamina restore and 2s decay pause also remain active for 10s after triggering a racial crisis surge.
 
 ## Skirmisher
 
-*You never stand still long enough to be hit. Loose, step, loose again, always close enough to see their eyes and never close enough for their steel.*
+*You loose on the move and never yield the midrange, keeping every foe just inside your reach and outside theirs.*
 
-- **Passive:** Bows deal 20% more damage to targets 7 to 28 meters away.
-- **Major:** Archery
-- **Minor:** Light Armor, One-handed, Sneak, Smithing
-- **Starting gear:** Long Bow, 24 Iron Arrows, Leather Armor, Leather Boots, Leather Bracers, Leather Helmet, Steel Dagger
+- **Passive:** Wearing a Light Armour cuirass (no Heavy Armour) grants +20% movement speed while drawing a bow. Bow hits at 7 to 28m deal +25% damage, gain +15% critical chance, restore 12 Stamina, and grant +1 racial momentum (3s cooldown).
+- **Major (20):** Archery
+- **Minor (15):** Light Armor, One-handed, Sneak, Smithing
+- **Starting gear:** Hide Armor, Hide Boots, Hide Bracers, Hunting Shortbow, 30 Iron Arrows
 
-> Crossbows don't get the bonus.
+> Bows only; crossbows do not trigger Skirmisher bonuses. Wearing any Heavy Armour piece disables the +20% bow-draw speed.
 
 ## Sorcerer
 
-*You bargained with powers older than the Empire. The storm answers when you call, and something else answers when you summon.*
+*You weave fire, frost, and lightning in relentless sequence until the air itself buckles with arcane force.*
 
-- **Passive:** Fire, frost and shock spells cost 10% less Magicka.
-- **Major:** Destruction
-- **Minor:** Conjuration, Alteration, Restoration, Enchanting
-- **Starting gear:** Hooded Black Robes, Common Shoes, 2 Potions of Minor Magicka
-- **Starting spells:** Sparks, Conjure Wolf Familiar
+- **Passive:** Destruction spells cost 15% less Magicka. Hitting an enemy with two different elements (Fire, Frost, or Shock) within 6s boosts your damaging spells by +25% for 5s, restores 15 Magicka, and grants +1 racial momentum (3s cooldown).
+- **Major (20):** Destruction
+- **Minor (15):** Alteration, Conjuration, Enchanting, Restoration
+- **Starting gear:** Novice Robes of Destruction, Novice Hood, Common Shoes, Iron Dagger
+- **Starting spells:** Sparks
 
-## Templar
+> Alternating any two of Fire, Frost, and Shock on the same target within 6s triggers Arcane Overload.
 
-*Sworn to the light of Arkay, you mend the faithful and put the restless dead back in the ground.*
+## Spellbreaker
 
-- **Passive:** Your Restoration spells heal 20% more.
-- **Major:** Restoration
-- **Minor:** One-handed, Heavy Armor, Smithing, Speech
-- **Starting gear:** Iron Armor, Iron Boots, Iron Gauntlets, Iron Helmet, Steel Mace, Amulet of Arkay
-- **Starting spells:** Turn Lesser Undead
+*You meet raised blades and gathered spells head-on, shattering an enemy's rhythm and turning their power back.*
 
-## Thief
+- **Passive:** Interrupting an enemy spellcast or power attack drains 25% of their current Magicka and Stamina, grants +1 racial momentum, and increases the damage of your next weapon hit or spell within 4s by +25% (3s cooldown).
+- **Major (20):** Block
+- **Minor (15):** One-handed, Alteration, Light Armor, Enchanting
+- **Starting gear:** Hide Armor, Hide Boots, Hide Shield, Iron Mace
+- **Starting spells:** Lesser Ward
 
-*Every lock is a riddle and every pocket a promise. The Guild taught you that the best take is the one nobody notices.*
-
-- **Passive:** Your chance to pickpocket is 15% higher.
-- **Major:** Pickpocket
-- **Minor:** One-handed, Sneak, Lockpicking, Light Armor
-- **Starting gear:** Leather Armor, Leather Boots, Leather Bracers, Leather Helmet, Iron Dagger, 10 Lockpicks
+> Hitting an enemy mid-cast interrupts the spell, drains 25% of their remaining Magicka and Stamina, and arms Spellbreaker Counter for 4s (consumed on your next weapon hit or damaging spell).
 
 ## Vigilant
 
-*The Vigil of Stendarr sent you to purge the unholy. Undead, Daedra and beasts that wear the skin of men all fall to your hammer.*
+*Sworn to Stendarr's mercy, you walk into dark places with hammer and ward.*
 
-- **Passive:** Your weapons deal 20% more damage to undead, Daedra and werewolves.
-- **Major:** Two-handed
-- **Minor:** Heavy Armor, Block, Smithing, Alchemy
-- **Starting gear:** Steel Armor, Steel Cuffed Boots, Steel Nordic Gauntlets, Steel Helmet, Steel Warhammer, Amulet of Stendarr
+- **Passive:** Permanently sworn to Stendarr (40% Favour). +15% Magic Resist; vs undead, Daedra, vampires, and werewolves: +25% weapon/Restoration damage, +20 Sun on power attacks (and 35 Magicka drain vs casters), and +1 momentum on block/kill (3s cooldown).
+- **Major (20):** Two-handed
+- **Minor (15):** Heavy Armor, Block, Restoration, Smithing
+- **Starting gear:** Novice Robes of Restoration, Iron Boots, Iron Gauntlets, Amulet of Stendarr, Iron Warhammer
+- **Starting spells:** Lesser Ward
+
+> [!WARNING] Picking Vigilant binds your character permanently to Stendarr starting at 40% Favour, regardless of race or what you select on the Faith page. Other deities' shrines will refuse you, and quest temptations or switches away from Stendarr are overridden to restore Stendarr worship with your favour intact.
+
+## Warden
+
+*You loose a shot to open the gap, then close with steel before your quarry can steady its footing.*
+
+- **Passive:** Hitting an enemy at range or with a spell and following up in melee within 6s (or melee into ranged/spell) grants +20% weapon and spell damage, +15% critical chance for 6s, and +1 racial momentum (4s cooldown per target).
+- **Major (20):** One-handed
+- **Minor (15):** Archery, Alchemy, Alteration, Sneak
+- **Starting gear:** Hide Armor, Hide Boots, Hunting Shortbow, 24 Iron Arrows, Iron War Axe
+
+> Both sequences work: ranged or spell into melee, or melee into ranged or spell, tracked per target on a 4s cooldown.
+
+## Witcher
+
+*You carry silver for monsters, venom for the hunt, and a ledger of every quarry's weakness earned in blood.*
+
+- **Passive:** Silver weapons deal +20% damage and applied poisons last +2 hits. Slaying 10 / 35 / 75 foes in each of 7 monster families permanently grants +10% crit chance, +15% weapon damage (+1 momentum on kill), and 15% less physical damage taken vs that family.
+- **Major (20):** Alchemy
+- **Minor (15):** One-handed, Light Armor, Alteration, Smithing
+- **Starting gear:** Leather Armor, Leather Boots, Leather Bracers, Silver Sword, 2 Frostbite Venom
+
+| Bestiary tier | Kills in family | Permanent bonus vs that family |
+| --- | --- | --- |
+| Tier I | 10 | +10% critical hit chance |
+| Tier II | 35 | +15% weapon damage and +1 racial momentum on kill |
+| Tier III | 75 | 15% less physical damage taken |
+
+> The 7 tracked monster families are **Undead**, **Beasts**, **Dwarven Automatons**, **Daedra**, **Dragons**, **Giants & Trolls**, and **Falmer & Chaurus** (trolls and chaurus count only in their own families, never twice). View your live kill counts and unlocked tiers anytime in **Class & Bestiary** under **Lumina**.

@@ -88,7 +88,7 @@
     }
 
     function blank() {
-        return { step: "race", race: -1, sign: byDefault(data.signs), god: byDefault(data.gods), level: 1, skills: {}, perks: {}, tree: 0, focus: null };
+        return { step: "race", race: -1, sign: byDefault(data.signs), god: byDefault(data.gods), cls: byDefault(data.classes), traits: [], traitFocus: 0, level: 1, skills: {}, perks: {}, tree: 0, focus: null };
     }
 
     // rules
@@ -100,13 +100,38 @@
         return data.races[state.race];
     }
 
+    function chosenClass() {
+        return data.classes.list[state.cls];
+    }
+
+    function lockedGodIndex() {
+        const c = chosenClass();
+        if (!c || !c.god) {
+            return -1;
+        }
+        return data.gods.list.findIndex(g => g.name === c.god);
+    }
+
+    function syncGod() {
+        const locked = lockedGodIndex();
+        if (locked >= 0) {
+            state.god = locked;
+        } else if (!godOpen(data.gods.list[state.god])) {
+            state.god = byDefault(data.gods);
+        }
+    }
+
     function skillName(id) {
         return data.skills[skillIndex[id]].name;
     }
 
     function startLevel(k) {
-        const r = race();
         const s = data.skills[k];
+        const c = chosenClass();
+        if (c && s.av !== undefined) {
+            return c.skills[s.id] || data.classes.others;
+        }
+        const r = race();
         if (r && r.skills[s.id]) {
             return s.start + r.skills[s.id];
         }
@@ -282,6 +307,10 @@
     }
 
     function godOpen(g) {
+        const locked = lockedGodIndex();
+        if (locked >= 0) {
+            return g === data.gods.list[locked];
+        }
         const r = race();
         return g.any || !r || g.races.includes(r.id);
     }
@@ -304,6 +333,10 @@
         }
         q.set("s", state.sign);
         q.set("g", state.god);
+        q.set("c", state.cls);
+        if (state.traits.length) {
+            q.set("x", state.traits.join("_"));
+        }
         q.set("l", state.level);
         q.set("v", state.tree);
         const k = [];
@@ -348,6 +381,23 @@
         if (whole(q, "g", data.gods.list.length) >= 0) {
             state.god = whole(q, "g", data.gods.list.length);
         }
+        if (whole(q, "c", data.classes.list.length) >= 0) {
+            state.cls = whole(q, "c", data.classes.list.length);
+        }
+        const seen = new Set();
+        for (const part of (q.get("x") || "").split("_")) {
+            if (!part) {
+                continue;
+            }
+            const n = Number(part);
+            if (Number.isInteger(n) && n >= 0 && n < data.traits.list.length && !seen.has(n) && state.traits.length < data.traits.max) {
+                seen.add(n);
+                state.traits.push(n);
+            }
+        }
+        if (state.traits.length) {
+            state.traitFocus = state.traits[0];
+        }
         if (whole(q, "v", data.skills.length) >= 0) {
             state.tree = whole(q, "v", data.skills.length);
         }
@@ -364,11 +414,9 @@
                 state.perks[s.nodes[n].p] = Math.min(r, data.perks[s.nodes[n].p].ranks.length);
             }
         }
+        syncGod();
         prune();
         state.level = clamp(Number(q.get("l")) || 1, minLevel(), MAX_LEVEL);
-        if (!godOpen(data.gods.list[state.god])) {
-            state.god = byDefault(data.gods);
-        }
     }
 
     // share code: fixed-width fields packed into base64url, stamped with the shape of the lists it was made from
@@ -378,7 +426,7 @@
     }
 
     function stamp() {
-        let text = data.races.length + "|" + data.signs.list.length + "|" + data.gods.list.length;
+        let text = data.races.length + "|" + data.signs.list.length + "|" + data.gods.list.length + "|" + data.classes.list.length + "|" + data.traits.list.length;
         for (const s of data.skills) {
             text += "|" + s.id + ":" + s.nodes.map(n => n.p + "/" + data.perks[n.p].ranks.length).join(",");
         }
@@ -414,6 +462,11 @@
         put(state.race + 1, bitsFor(data.races.length));
         put(state.sign, bitsFor(data.signs.list.length));
         put(state.god, bitsFor(data.gods.list.length));
+        put(state.cls, bitsFor(data.classes.list.length));
+        put(state.traits.length, bitsFor(data.traits.max));
+        for (let j = 0; j < data.traits.max; j++) {
+            put(j < state.traits.length ? state.traits[j] : 0, bitsFor(data.traits.list.length));
+        }
         put(state.level, bitsFor(MAX_LEVEL));
         data.skills.forEach(function (s, k) {
             if ((state.skills[k] || 0) > startLevel(k)) {
@@ -469,8 +522,24 @@
         next.race = read(bitsFor(data.races.length)) - 1;
         next.sign = read(bitsFor(data.signs.list.length));
         next.god = read(bitsFor(data.gods.list.length));
+        next.cls = read(bitsFor(data.classes.list.length));
+        const traitCount = read(bitsFor(data.traits.max));
+        const traitSeen = new Set();
+        for (let j = 0; j < data.traits.max; j++) {
+            const tv = read(bitsFor(data.traits.list.length));
+            if (j < traitCount) {
+                if (tv >= data.traits.list.length || traitSeen.has(tv)) {
+                    return "That code is damaged.";
+                }
+                traitSeen.add(tv);
+                next.traits.push(tv);
+            }
+        }
+        if (next.traits.length) {
+            next.traitFocus = next.traits[0];
+        }
         next.level = read(bitsFor(MAX_LEVEL));
-        if (next.race >= data.races.length || next.sign >= data.signs.list.length || next.god >= data.gods.list.length || next.level < 1 || next.level > MAX_LEVEL) {
+        if (next.race >= data.races.length || next.sign >= data.signs.list.length || next.god >= data.gods.list.length || next.cls >= data.classes.list.length || traitCount > data.traits.max || next.level < 1 || next.level > MAX_LEVEL) {
             return "That code is damaged.";
         }
         for (let k = 0; k < data.skills.length; k++) {
@@ -496,11 +565,9 @@
         }
         next.step = "summary";
         state = next;
+        syncGod();
         prune();
         state.level = clamp(state.level, minLevel(), MAX_LEVEL);
-        if (!godOpen(data.gods.list[state.god])) {
-            state.god = byDefault(data.gods);
-        }
         return "";
     }
 
@@ -517,10 +584,17 @@
             return data.signs.list[state.sign].name;
         }
         if (id === "god") {
-            return data.gods.list[state.god].name;
+            const name = data.gods.list[state.god].name;
+            return lockedGodIndex() >= 0 ? name + " (Locked)" : name;
         }
-        if (id === "class" || id === "traits") {
-            return "Coming soon";
+        if (id === "class") {
+            return chosenClass().name;
+        }
+        if (id === "traits") {
+            if (state.traits.length) {
+                return state.traits.map(k => data.traits.list[k].name).join(", ");
+            }
+            return "None";
         }
         if (id === "perks") {
             return used() + " perks, level " + state.level;
@@ -574,7 +648,7 @@
                 img.alt = "";
                 img.loading = "lazy";
                 b.append(img);
-            } else if (kind !== "race") {
+            } else if (kind !== "race" && kind !== "class" && kind !== "traits") {
                 b.append(el("span", "bm-tile-img bm-tile-blank"));
             }
             const cap = el("span", "bm-tile-cap");
@@ -651,6 +725,11 @@
             box.append(el("p", "eyebrow", g.type));
         }
         box.append(el("h3", "bm-detail-title", g.name));
+        if (lockedGodIndex() >= 0) {
+            const c = chosenClass();
+            const oath = section(box, "Oath");
+            oath.append(el("p", "bm-note", "Locked to " + c.god + " (" + c.favour + "% starting Favour) by the " + c.name + " class. Choose another class to unlock other deities."));
+        }
         paras(box, g.desc);
         if (!g.any) {
             const names = data.races.filter(r => g.races.includes(r.id)).map(r => r.name);
@@ -659,10 +738,141 @@
         }
     }
 
-    function emptyStep(text) {
-        const box = el("div", "bm-empty");
-        box.append(el("p", "bm-text", text));
-        return box;
+    function classSkills(c) {
+        return Object.entries(c.skills).sort((a, b) => b[1] - a[1]);
+    }
+
+    function classStep() {
+        const items = data.classes.list.map(function (c, i) {
+            const major = classSkills(c)[0];
+            return { i: i, name: c.name, sub: "Major: " + skillName(major[0]) };
+        });
+        return picker("class", items, state.cls, classDetail);
+    }
+
+    function classDetail(box) {
+        const c = chosenClass();
+        box.append(el("h3", "bm-detail-title", c.name));
+        const chips = el("ul", "bm-chips");
+        for (const [id, v] of classSkills(c)) {
+            const li = el("li", "bm-chip");
+            li.append(el("span", "", skillName(id)), el("span", "bm-plus", String(v)));
+            chips.append(li);
+        }
+        box.append(chips);
+        box.append(el("p", "bm-hint", "All other starting skills begin at " + data.classes.others + " (replaces racial starting skill bonuses)."));
+        if (c.flavor) {
+            box.append(el("p", "bm-flavor", c.flavor));
+        }
+        const pas = section(box, "Passive");
+        paras(pas, c.desc);
+        if (c.god) {
+            const oath = section(box, "Faith Oath");
+            oath.append(el("p", "bm-note", "Permanently sworn to " + c.god + " (" + c.favour + "% starting Favour). Selecting Vigilant locks Deity to " + c.god + "."));
+        }
+        if (c.gear && c.gear.length) {
+            const gear = section(box, "Starting Gear");
+            const ul = el("ul", "bm-list");
+            for (const item of c.gear) {
+                ul.append(el("li", "", item));
+            }
+            gear.append(ul);
+        }
+        if (c.spells && c.spells.length) {
+            const spells = section(box, "Starting Spells");
+            const ul = el("ul", "bm-list");
+            for (const sp of c.spells) {
+                ul.append(el("li", "", sp));
+            }
+            spells.append(ul);
+        }
+    }
+
+    function traitsStep() {
+        const wrap = el("div", "bm-pick bm-pick-traits");
+        const col = el("div", "bm-traits-col");
+        const bar = el("div", "bm-traits-bar");
+        bar.append(el("span", "bm-field-label", state.traits.length + " of " + data.traits.max + " picked"));
+        if (state.traits.length) {
+            bar.append(button("bm-link-btn", "Clear traits", "cleartraits"));
+        }
+        const grid = el("div", "bm-grid");
+        const atMax = state.traits.length >= data.traits.max;
+        data.traits.list.forEach(function (tr, k) {
+            const picked = state.traits.includes(k);
+            const b = button("bm-tile", undefined, "trait");
+            b.dataset.i = k;
+            b.setAttribute("aria-pressed", String(picked));
+            if (picked) {
+                b.classList.add("is-on");
+            } else if (atMax) {
+                b.classList.add("is-cap");
+            }
+            if (k === state.traitFocus) {
+                b.classList.add("is-focus");
+            }
+            const cap = el("span", "bm-tile-cap");
+            cap.append(el("span", "bm-tile-name", tr.name));
+            cap.append(el("span", "bm-tile-sub", picked ? "Picked" : "Optional"));
+            b.append(cap);
+            grid.append(b);
+        });
+        col.append(bar, grid);
+        const aside = el("aside", "bm-detail");
+        traitsDetail(aside);
+        wrap.append(col, aside);
+        return wrap;
+    }
+
+    function traitsDetail(box) {
+        const k = state.traitFocus;
+        const tr = data.traits.list[k];
+        const picked = state.traits.includes(k);
+        const atMax = state.traits.length >= data.traits.max;
+        box.append(el("p", "eyebrow", state.traits.length + " of " + data.traits.max + " traits picked"));
+        box.append(el("h3", "bm-detail-title", tr.name));
+        if (tr.flavor) {
+            box.append(el("p", "bm-flavor", tr.flavor));
+        }
+        const pas = section(box, "Passive");
+        paras(pas, tr.desc);
+        if (tr.spells && tr.spells.length) {
+            const spells = section(box, "Starting Spells");
+            const ul = el("ul", "bm-list");
+            for (const sp of tr.spells) {
+                ul.append(el("li", "", sp));
+            }
+            spells.append(ul);
+        }
+        const acts = el("div", "bm-acts");
+        if (picked) {
+            const rm = button("btn btn-ghost", "Remove trait", "trait");
+            rm.dataset.i = k;
+            acts.append(rm);
+        } else if (!atMax) {
+            const add = button("btn btn-primary", "Pick trait", "trait");
+            add.dataset.i = k;
+            acts.append(add);
+        } else {
+            box.append(el("p", "bm-hint bm-sec", "You have picked " + data.traits.max + " traits. Remove one to pick another."));
+        }
+        if (acts.children.length) {
+            box.append(acts);
+        }
+        if (state.traits.length) {
+            const sec = section(box, "Picked traits");
+            const list = el("ul", "bm-picked-list");
+            for (const idx of state.traits) {
+                const li = el("li", "bm-picked-row");
+                const foc = button("bm-picked-name", data.traits.list[idx].name, "focustrait");
+                foc.dataset.i = idx;
+                const rm = button("bm-link-btn", "Remove", "trait");
+                rm.dataset.i = idx;
+                li.append(foc, rm);
+                list.append(li);
+            }
+            sec.append(list);
+        }
     }
 
     function stepper(act, value, low, high) {
@@ -1064,13 +1274,30 @@
     function summaryStep() {
         const wrap = el("div", "bm-summary");
         const picks = el("div", "bm-cards");
-        const cards = [["Race", stepValue("race")], ["Birth Sign", data.signs.list[state.sign].name], ["Deity", data.gods.list[state.god].name], ["Level", String(state.level)], ["Perks", used() + " of " + (state.level - 1)]];
+        const c = chosenClass();
+        const godLabel = lockedGodIndex() >= 0 ? data.gods.list[state.god].name + " (" + c.favour + "% Favour, Locked)" : data.gods.list[state.god].name;
+        const cards = [["Race", stepValue("race")], ["Birth Sign", data.signs.list[state.sign].name], ["Deity", godLabel], ["Class", c.name], ["Traits", stepValue("traits")], ["Level", String(state.level)], ["Perks", used() + " of " + (state.level - 1)]];
         for (const [label, value] of cards) {
-            const c = el("div", "bm-card");
-            c.append(el("span", "bm-field-label", label), el("span", "bm-card-v", value));
-            picks.append(c);
+            const card = el("div", "bm-card");
+            card.append(el("span", "bm-field-label", label), el("span", "bm-card-v", value));
+            picks.append(card);
         }
         wrap.append(picks);
+        const meta = el("div", "bm-sum-meta");
+        const cbox = el("div", "bm-sum-tree");
+        cbox.append(el("div", "bm-sum-head", undefined));
+        cbox.firstChild.append(el("span", "bm-sum-name", "Class: " + c.name));
+        cbox.append(el("p", "bm-text", c.desc));
+        meta.append(cbox);
+        for (const idx of state.traits) {
+            const tr = data.traits.list[idx];
+            const tbox = el("div", "bm-sum-tree");
+            const head = el("div", "bm-sum-head");
+            head.append(el("span", "bm-sum-name", "Trait: " + tr.name));
+            tbox.append(head, el("p", "bm-text", tr.desc));
+            meta.append(tbox);
+        }
+        wrap.append(meta);
         const trees = el("div", "bm-sum-trees");
         data.skills.forEach(function (s, k) {
             const taken = s.nodes.filter(n => rankOf(n.p) > 0);
@@ -1111,9 +1338,9 @@
         } else if (state.step === "god") {
             stageEl.append(godStep());
         } else if (state.step === "class") {
-            stageEl.append(emptyStep("Classes are on the way."));
+            stageEl.append(classStep());
         } else if (state.step === "traits") {
-            stageEl.append(emptyStep("Traits are on the way."));
+            stageEl.append(traitsStep());
         } else if (state.step === "perks") {
             stageEl.append(perksStep());
         } else {
@@ -1163,9 +1390,7 @@
         }
         if (act === "race") {
             state.race = i;
-            if (!godOpen(data.gods.list[state.god])) {
-                state.god = byDefault(data.gods);
-            }
+            syncGod();
         } else if (act === "sign") {
             state.sign = i;
             prune();
@@ -1174,6 +1399,23 @@
                 return;
             }
             state.god = i;
+        } else if (act === "class") {
+            state.cls = i;
+            syncGod();
+            prune();
+            state.level = clamp(state.level, minLevel(), MAX_LEVEL);
+        } else if (act === "trait") {
+            state.traitFocus = i;
+            const at = state.traits.indexOf(i);
+            if (at >= 0) {
+                state.traits.splice(at, 1);
+            } else if (state.traits.length < data.traits.max) {
+                state.traits.push(i);
+            }
+        } else if (act === "focustrait") {
+            state.traitFocus = i;
+        } else if (act === "cleartraits") {
+            state.traits = [];
         } else if (act === "tree") {
             state.tree = i;
             state.focus = null;
