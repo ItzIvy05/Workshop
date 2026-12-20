@@ -11,20 +11,17 @@
 *CritterSpawnMaster.esl
 *unofficial elven hunter armor patch.esl
 *unofficial daedric mail armor patch.esl
-*Tamrielic Distribution.esl
-*AEI - Creatures.esl
 *Skyrim Extended Cut - Saints and Seducers.esp
 *ECSS - Dawnfang Patch.esl
 *LexiconSKSE.esl
 *PerkEntryPointExtender.esl
 *OCF.esp
-*AHZmoreHUD.esl
 *TrueHUD.esl
 *SmoothCam.esl
-*ModernWaitMenu.esl
 *Miasma.esp
+*BSAssets.esm
+*BSHeartland.esm
 *Vigilant.esm
-*ETaC - RESOURCES.esp
 *EVGAnimatedTraversal.esl
 *evgSIRENROOT.esm
 *ksws07_quest.esm
@@ -32,88 +29,99 @@
 *Tools of Kagrenac.esp
 *3DNPC.esp
 *CavesofMorrowind.esp
+*Sjolthryn.esm
+*Sjolthryn - BS Integration.esl
+*Icebloom.esl
+*Lightpower.esl
+*AncientBloodII.esl
+*KittySpellPack01.esl
 *Ashe - Fire and Blood.esp
+*ENRRaime.esp
+*HLIORemi.esp
 *Lucien.esp
 *Lucien-AnniversaryEdition-Patch.esp
-*HLIORemi.esp
+*Lucien-BSAssets-Patch.esp
+*Lucien-Bruma-Patch.esp
+*SurvivalControlPanel.esp
+*SpiderAnim.esl
+*Giant_New_Anim.esl
+*TrollAnim.esl
+*LurkerAnim.esl
+*SCSI-ACTbfco-Main.esp
+*kcf.esm
+*Dismembering Framework.esm
+*Lumina - Armor Compendium.esp
+*Lumina - Gear Distributor.esm
+*Resources - The Great Cities.esp
+*SnozzResources.esp
 *SMIM-SE-Merged-All.esp
 *Mesh Improvement Compilation.esp
-*Alpine Forest of Whiterun Valley.esp
-*Natural Waterfalls.esp
-*Natural Waterfalls - Dragonborn.esp
-*Natural Waterfalls - Blackreach.esp
-*Natural Waterfalls - Dawnguard.esp
-*Nature of the Wild Lands.esp
-*Aspens Ablaze.esp
-*SnozzResources.esp
-*JK's College of Winterhold.esp
-*Grand Solitude - The Walls of High King Erling.esp
-*Grand Solitude - Lighten Addon.esp
-*Snazzy Location Resources.esp
-*Resources - The Great Cities.esp
 *BluePalaceTerrace.esp
+*Grand Solitude - The Walls of High King Erling.esp
 *BluePalaceTerrace-Grand Solitude-Patch.esl
+*Grand Solitude - Lighten Addon.esp
+*JKs The Drunken Huntsman.esp
 *JK's Blue Palace.esp
 *JK's Blue Palace Terrace.esp
 *JK's Castle Volkihar.esp
-*Snazzy Interiors - Sarethi Farm.esp
+*JK's College of Winterhold.esp
+*Snazzy Location Resources.esp
+*Snazzy Interiors - Dawnstar AIO.esp
+*Snazzy Proudspire Manor.esp
 *Snazzy Black Briar Lodge.esp
+*Snazzy Morthal Jarl's Longhouse.esp
+*Snazzy Honeyside.esp
 *Snazzy Honningbrew Meadery.esp
-*Snazzy Drelas Cottage.esp
-*JKs The Drunken Huntsman.esp
-*Snazzy Interiors - Markarth AIO.esp
+*Snazzy Interiors - Winterhold AIO.esp
+*Snazzy Interiors - Windhelm AIO.esp
+*Snazzy Interiors - Whiterun AIO.esp
+*Snazzy Interiors - Solitude AIO.esp
+*Snazzy Interiors - Sarethi Farm.esp
+*Snazzy Interiors - Rorik's Manor.esp
 *Snazzy Interiors - Riften AIO.esp
 *Snazzy Interiors - Riften AIO 2.esp
-*Snazzy Interiors - Solitude AIO.esp
-*Snazzy Interiors - Whiterun AIO.esp
-*Snazzy Interiors - Windhelm AIO.esp
-*Snazzy Interiors - Winterhold AIO.esp
-*Snazzy Interiors - Dawnstar AIO.esp
-*Snazzy Interiors - Falkreath AIO.esp
-*Snazzy Interiors - Morthal AIO.esp
 *Snazzy Interiors - Raven Rock AIO.esp
-*Snazzy Interiors - Frostfruit Inn.esp
-*Snazzy Interiors - Darkwater Crossing Verner and Annekke's House.esp
+*Snazzy Interiors - Morthal AIO.esp
+*Snazzy Interiors - Markarth AIO.esp
 *Snazzy Interiors - Karthwasten Hall.esp
-*Snazzy Interiors - Rorik's Manor.esp
-*Snazzy Proudspire Manor.esp
-*Snazzy Honeyside.esp
-*AncientBloodII.esl
-*Lightpower.esl
-*KittySpellPack01.esl
-*Icebloom.esl
-*SurvivalControlPanel.esp
-*Dismembering Framework.esm
-*kcf.esm
-*SCSI-ACTbfco-Main.esp
-*Giant_New_Anim.esl
-*SpiderAnim.esl
-*TrollAnim.esl
-*LurkerAnim.esl
+*Snazzy Interiors - Frostfruit Inn.esp
+*Snazzy Interiors - Falkreath AIO.esp
+*Snazzy Interiors - Darkwater Crossing Verner and Annekke's House.esp
+*Snazzy Drelas Cottage.esp
+*Snazzy Dawnstar Jarl's Longhouse.esp
+*Praedys_Soulcairn.esm
+*Better Dynamic Snow SE - DisableRefs.esm
+*better-dynamic-ash-lr.esm
+*better-dynamic-ash-docks.esm
+*better-dynamic-ash-boats.esm
+*Alpine Forest of Whiterun Valley.esp
+*Natural Waterfalls.esp
+*Natural Waterfalls - Dragonborn.esp
+*Natural Waterfalls - Dawnguard.esp
+*Natural Waterfalls - Blackreach.esp
+*Aspens Ablaze.esp
+*SGEyebrows.esp
 *Expressive Facegen Morphs.esl
 *High Poly Head.esm
-*RSkyrimChildren.esm
-*SGEyebrows.esp
+*Water for ENB.esm
 *Helios.esp
 *Lux - Resources.esp
-*Water for ENB.esm
 *Lux Via.esp
 *Lux Orbis - Master plugin.esm
 *Lux - Master plugin.esm
 *PGPatcher.esp
 *DynDOLOD.esm
 *WERoad02Fix.esp
-*fixLOD.esp
+*WardenWood.esp
+*bleedoutFix.esp
 *Simplicity of Seeding.esp
 *Book Covers Skyrim.esp
-*allowProgressBugFix.esp
-*Trainers Gold Reclaim Fix.esp
-*Staves On Self Fix.esp
 *BeardMaskFix.esp
-*Hunters Not Bandits.esp
-*bleedoutFix.esp
+*Staves On Self Fix.esp
 *Disable Havok Script Tweak Resource - Exclusions.esp
+*Hunters Not Bandits.esp
 *Imperial Thalmor Stormcloak Patrols Fixes.esp
+*Trainers Gold Reclaim Fix.esp
 *Vanilla Eating Animation Fix.esp
 *Hearthfires Houses Building Fix.esp
 *defaultCubemapFix.esp
@@ -138,18 +146,16 @@
 *AnthorDragonFix.esp
 *Proving Honor Companions Quest Progression Fix.esp
 *Vilkas Spar Skip.esp
-*Twitching Plates Fix.esp
 *Brawling - No Hitting Bystanders.esp
 *Neutral Whiterun Guards.esp
 *FNIS.esp
 *Siege at Icemoth Occlusion addon.esp
 *MMSF.esp
+*sweepingOrganizesStuff.esp
+*Gamepad++.esp
+*Awww.esp
 *Ghosts of the Tribunal Occlusion addon.esp
 *The Cause Occlusion addon.esp
-*Backpack Tweaks.esp
-*Alternative Dragon Plate Armor Tweaks.esp
-*CC Arcane Accessories Tweaks and Enhancements.esp
-*Arcane Archer - Tweaks and Enhancements.esp
 *Creation Cave - Arms of Chaos.esp
 *Creation Cave - Bittercup.esp
 *Creation Cave - Bow of Shadows.esp
@@ -159,8 +165,6 @@
 *CC Farming - Tweaks and Enhancements.esp
 *CC Farming - TnE - CC Fishing Patch.esp
 *CC Farming - TnE MCM.esp
-*JELFearsomeFistsImproved.esp
-*FFFStormcloakOfficerGauntlets.esp
 *Fishing - Voiced.esp
 *Simple Fishing Overhaul.esp
 *FancyFishing.esp
@@ -177,7 +181,6 @@
 *MorihausRefugeStandalone.esp
 *Myrwatch - Tweaks and Enhancements.esp
 *Myrwatch - TnE - CC Fishing Patch.esp
-*JELNordicJewelryReintegrated.esp
 *Pets of Skyrim - Voiced.esp
 *Redguard Elite Armaments - Voiced Narrative.esp
 *ECSS - Shadowrend Patch.esp
@@ -187,7 +190,6 @@
 *TheGiftofSaturalia.esp
 *TheGiftOfSaturalia_CC_Patch.esp
 *TheGiftOfSaturalia_MiscQuestsTweak.esp
-*Spell Knight Armor - Vigilant Integration.esp
 *StendarrsChosen.esp
 *CauseReducedCut.esp
 *The Cause - Rare Curios Patch.esp
@@ -196,10 +198,6 @@
 *Creation Cave - The Gray Cowl Returns.esp
 *CC Tundra Homestead - Tweaks and Enhancements.esp
 *CC Umbra - Reduced Cut.esp
-*Tamrielic Distribution - Dead Man's Dread.esp
-*Tamrielic Distribution - Netch Leather.esp
-*Tamrielic Distribution - Rare Curios.esp
-*Tamrielic Distribution - Vigil Enforcer.esp
 *SkyUI_SE.esp
 *b612.esp
 *SkyInteract.esp
@@ -209,25 +207,14 @@
 *TrueDirectionalMovement.esp
 *TDM Target Lock Fix - Bristleback.esp
 *CameraSwitchDuringDialogue.esp
+*DialogueCamera.esp
 *Dynamic Activation Key.esp
 *Dynamic Activation Key - MCM.esp
 *Dynamic Activation Key - Addons Collection.esp
-*LoadScreenCompendium.esp
-*Better Help.esp
-*Convenient Reading.esp
-*Character Menu SE.esp
-*CMSE Thane.esp
-*C.O.C.K.S.Enhanced.esp
-*NeaterCookingCategories.esp
-*HotkeyReminder.esp
-*Hotkey Reminder Prompt.esp
-*PhotoMode.esp
-*Quick Item Transfer.esp
-*QuickLootIE.esp
-*Dragonborns Bestiary.esp
-*The Dragonborn's Fishiary.esp
-*Dragonborns Bestiary - UI.esp
-*StartMenuRedesigned.esp
+*Tamriel Illuminated.esp
+*Tamriel Illuminated - Kirkbride and Klimenko.esp
+*Tamriel Illuminated - ESO.esp
+*Tamriel Illuminated - Hardi.esp
 *FloatingSubtitles.esp
 *Legendary Map.esp
 *I4IconAddon.esp
@@ -237,17 +224,23 @@
 *I4ArmorIconsOverhaul.esp
 *I4ShoutIconsOverhaul.esp
 *I4WeaponIconsOverhaul.esp
-*PENIS_IconsAddon.esp
 *RotolsMoreIcons.esp
+*CoMAP - Jorrvaskr Marker.esp
+*CoMAP - Stendarr Marker.esp
 *RaceMenu.esp
 *RaceMenuPlugin.esp
-*Racemenu - Character Creation Natural Light.esp
+*Anise's Key.esp
 *Companions at Mirmulnir.esp
 *Dungeon Quests are not Miscellaneous.esp
 *A False Front Fix.esp
 *Quest Fixes.esp
 *CC Fishing - Delayed Start.esp
 *Storm the Thalmor Embassy.esp
+*CivilWarQuestlineFixedAF.esp
+*CivilWarQuestlineFixedAF - Grand Solitude Patch.esp
+*CivilWarQuestlineFixedAF - ITSPF Patch.esp
+*W8INoU.esp
+*W8INoU - Bruma.esp
 *Andrealphus Jobs Overhaul - MASTER.esp
 *BuyableGoldenClaw.esp
 *Bring Meeko to Lod.esp
@@ -255,6 +248,7 @@
 *Dawnguard - HoV Req.esp
 *Favor Quests Seperated.esp
 *Favor Quests Seperated - USSEP Patch.esp
+*CivilWarQuestlineFixedAF - Favor Quests Separated Patch.esp
 *HarvestYourBlood.esp
 *HarvestYourFriendsBlood.esp
 *Headhunter - Bounties Redone.esp
@@ -263,6 +257,7 @@
 *Miscellaneous Quests are Favors.esp
 *More Thalmor Dossiers.esp
 *THTE - MTD Patch.esp
+*Flow-CNoWerewolf.esp
 *MLQSomebodyElsesProblem.esp
 *RadiantRequirements.esp
 *The Gildergreen Grows.esp
@@ -280,6 +275,7 @@
 *Flow-TG and BookCoversSkyrim.esp
 *Flow-TG and SnazzyRiftenAIO.esp
 *Flow-TG and SnazzyHonningbrew.esp
+*Snazzy Morthal Jarl's Longhouse - Thieves Guild Plus Plus patch.esp
 *Bandit Lines Expansion.esp
 *DarkElfVoicesForBandits.esp
 *Werebeasts Dont Talk.esp
@@ -301,6 +297,7 @@
 *NPCs React To Necromancy.esp
 *Remarks of Dragonborn.esp
 *SeranaDialogAddon.esp
+*Snazzy Interiors - Raven Rock AIO - SDA patch.esp
 *JKs Castle Volkihar - SDA patch.esp
 *SDA Remiel Banter Patch.esp
 *SeranaRevampedKerstynVoicesDawnguard.esp
@@ -345,7 +342,12 @@
 *Missives - Solstheim.esp
 *Missives - Quest Edits for Unique Missive Boards.esp
 *Missives - Bigger Trigger Box Range.esp
+*Missives - Heartland.esp
 *MissivesExpansion.esp
+*Missives - Boards Redone.esp
+*Missives - Boards Redo - Solstheim.esp
+*Missives Boards Redone - CotN Falkreath Patch.esp
+*Missives Redo - Grand Solitude Patch.esp
 *BountiesRedone_MissivesExtension.esp
 *BountiesRedone_Missives_Solstheim.esp
 *CutContentRestoration.esp
@@ -354,6 +356,7 @@
 *Skyrim Cut Content Restoration - Wild Horses Patch.esp
 *Skyrim Cut Content Restoration - Book Covers Skyrim Patch.esp
 *Skyrim Cut Content Restoration - Delphine's Map Reveals Dragon Mounds Patch.esp
+*Alpine Forest - Cut Content Restoration Patch.esp
 *Cut Content Restoration - Infiltration patch.esp
 *RBR - CC - Barley Dark Farm.esp
 *RedBag's Falkreath - Bear Cave Mill Addon.esp
@@ -372,6 +375,8 @@
 *Tools of Kagrenac - Rebalanced.esp
 *Tools of Kagrenac Occlusion Addon.esp
 *Miasma Occlusion Addon.esp
+*Sjolthryn - USSEP Patch.esp
+*Sjolthryn - Miasma Patch.esp
 *Vigilant Immersion Tweaks - All in One.esp
 *VIGILANT ElvenLabs voiced.esp
 *Vigilant Subtitle Fix MBVUP.esp
@@ -385,7 +390,6 @@
 *Vigilant - Wasteland Tree.esp
 *Vigilant CBBE Patch.esp
 *Vigilant and 1AncientImperial Patch.esp
-*Ashe Impressionist Patches.esp
 *Ashe Replacer Ponytail.esp
 *018Auri.esp
 *Auri Mount Texture Fix.esp
@@ -396,8 +400,6 @@
 *Song of the Green's fancy Pod.esp
 *AuriVampirismFix.esp
 *Auri Occlusion addon.esp
-*feris.esp
-*Apostate feris replacer.esp
 *KW-Kaidan.esp
 *KW-PaarthurnaxQuestExpansion Patch.esp
 *Akai Bushi - SerketHetyt's Kaidan Revoiced Overhaul.esp
@@ -423,6 +425,7 @@
 *Skyking Signs - Interesting NPCs Patch.esp
 *3DNPCSminorfixes.esp
 *3DNPC - Quest Requirement Tweaks.esp
+*interesting npcs ILS fix.esp
 *FourSkullINPCS.esp
 *Cuyima 3DNPC - Redone.esp
 *L3DNPCFollowerReplacer.esp
@@ -474,22 +477,26 @@
 *atlas map markers.esp
 *patch_AtlasMM_DelphineMap.esp
 *CoMAP - KhajiitCaravans.esp
-*CoMAP - Orc Stronghold Forts.esp
 *Map Marker Tweak - Forgotten Seasons.esp
 *Map Marker Tweak - Umbra.esp
 *NAT-ENB.esp
 *Helios_NAT III.esp
-*Helios_NAT III_Dark.esp
 *Lore Friendly Moons.esp
-*Rainbows Remade.esp
-*StormLightning.esp
 *ENB Light.esp
+*Rainbows Remade.esp
+*MoonsAndStars.esp
+*BSHeartland - No Custom Interface.esp
+*Bruma - NAT Weathers Patch.esp
+*Bruma - General Lighting Patch.esp
 *SMIM - USSEP patch.esp
 *Rally's All The Things.esp
 *PraedyApocrypha.esp
+*Praedys_SoulCairn PBR.esp
 *Publican's Perch - A Modular Bar and Counter Replacer.esp
 *Showcases of Skyrim - BOS Color Variance.esp
 *Alchemy Station Variants _ Clean.esp
+*HFs_Chests_remodel.esp
+*BSHeartland - HFs_Chest_remodel patch by Xtudo.esp
 *JS Instruments of Skyrim SE - Uniques.esp
 *JS Knapsacks SE.esp
 *Dynamic Things Alternative.esp
@@ -498,38 +505,33 @@
 *Diverse Gravestones Falkreath.esp
 *Rally's Nord War Horns - Unique Torygg's Horn.esp
 *Rally's Crates.esp
-*Diverse Grindstones BOS.esp
 *HFs_AretinoFamily_Heirloom.esp
 *KGs_Imperial_Tents.esp
+*sosPlaques.esp
 *Diverse Catches BOS.esp
-*Diverse Chicken Coops.esp
 *Dwemer Water Wheels.esp
 *Dovahnique's Diverse Dark Elf Lanterns - BOS.esp
-*HFs_Diverse(BOS)_Satchel.esp
 *HSF BOS Tankards.esp
 *Snazzy Silver Inkwell - BOS.esp
 *Skykings Unique Signs.esp
 *slightly Better Kettles - Camping Kettles.esp
-*HFs_Buttocks_Rest_BOS.esp
 *ALT - The Snow Elves Throne - BOS.esp
-*Distinguished Drapery - A Curtain Replacer.esp
 *Diverse Hunters Camps.esp
 *Diverse Hunter Camps Hunters Rest.esp
-*Lean-To Alternative - BOS Variance.esp
 *man_DaedricShrines.esp
 *man_DaedricShrines - CutContentRestoration patch by Xtudo.esp
+*man_DaedricShrines - The Only Cure patch by Xtudo.esp
 *Daedric Shrines - All In One Azura Replacer.esp
 *man_sithis.esp
 *man_kynarethStatue.esp
 *GG's Kynareth - Original mod statue disabler.esp
 *SolitudeTempleFrescoes.esp
-*SkyTEST Realistic Animals Lite - ESL.esp
+*DEER.esp
 *Fluffworks.esp
 *zz_HorseOverhaul.esp
 *FurPelts.esp
 *UniqueBarbas.esp
 *JELBettyNetch.esp
-*DEER - SkyTEST Lite Patched.esp
 *Bears of the North.esp
 *mihailhousecat.esp
 *MihailHouseCats Named Cats for Xtudo's Version.esp
@@ -544,68 +546,54 @@
 *zzjay Butterflies - Saints and Seducers Patch.esp
 *Dreambound Vaermina's Torpor.esp
 *flower mod.esp
-*Ivy Replacer BOS.esp
 *Flora Additions - Waterplants.esp
 *blendedshrooms.esp
 *Grumbledook_SwordFerns.esp
 *Subtypes of Snowberries.esp
-*NOTWL - Forgotten Vale.esp
-*NOTWL - Soul Cairn.esp
-*NotWL - Autumn Rift.esp
-*Skyrim Cut Content Restoration - Nature of the Wild Lands Patch.esp
-*Granite Hill CCR - Nature of the Wildlands Patch.esp
-*Nature of the Wild Lands - Daedric Shrines.esp
-*Nature of the Wild Lands - Blue Palace Terrace patch.esp
-*Nature of the Wildlands - Song of the Green.esp
-*Nature of the Wild Lands - Lux Via.esp
-*Snazzy Proudspire Manor - Nature of the Wild Lands patch.esp
-*Snazzy Interiors - Windhelm AIO - Nature of the Wild Lands patch.esp
-*Snazzy Black Briar Lodge - Nature of the Wild Lands patch.esp
-*3DNPC - Nature of the Wild Lands patch.esp
-*Shadow's NotWL - Solitude Docks Patch - Lite Trees.esp
+*Ivy Replacer BOS.esp
+*Freak's Floral Fields.esp
 *SelectionofStumpsBOS.esp
-*Diverse WoodChoppingBlocks.esp
 *Diverse Firewood Piles DTA Patch.esp
 *Diverse Firewood Piles.esp
-*Freak's Floral Meadows.esp
-*Witchy Wilderness Resources.esp
-*Simplicity of Snow.esp
+*Dense Forests of Lumina.esp
+*Alpine Forest - CC Farming Patch.esp
+*Alpine Forest - Lux Via Patch.esp
+*ICRFixes.esp
+*IcyFixes.esp
+*Better Dynamic Snow SE.esp
 *Simple Snow Improvements - Skyrim.esp
-*Simple Snow Improvements - Snow Forts.esp
 *Simple Snow Improvements - Giant Obelisk.esp
 *Simple Snow Improvements - Solstheim Ruins.esp
+*Simple Snow Improvements - Snow Forts.esp
 *Windhelm Snow Pile Fix.esp
-*ICRFixes.esp
-*Vanaheimr - Mines and Caves - PBR.esp
 *Stones of Solitude.esp
-*Shaders of Solstheim.esp
-*RedMountainPlumeSE.esp
-*Subtleties of Skyrim.esp
 *TerrainHelper.esp
-*Tomato's PBR Landscapes.esp
-*TomatoRim PBR - Landscapes - ECSS.esp
-*TomatoRim PBR - Shaders of Solstheim Patch.esp
-*Vanaheimr Mountains PBR.esp
+*better-dynamic-ash.esp
+*better-dynamic-ash-smim-patch.esp
+*better-dynamic-ash-boats-clutter.esp
+*Vanaheimr Landscapes.esp
+*Vanaheimr - Mines and Caves - PBR.esp
+*Apex Overhaul.esp
+*Apex Overhaul - Bears of the North Patch.esp
 *Epic Centurion Combat.esp
 *Humanoid Dragon Priest.esp
 *NPCs Take Cover.esp
 *ParryAll.esp
-*Realistic AI Detection 3 - Medium Interior, Medium Exterior.esp
 *Smart_NPC_Potions.esp
 *StealthKillDetectionFix.esp
 *StealthKillDetectionFixLite.esp
 *Ultimate NPC Dodging.esp
 *Ivy_VigilantAedricScepter.esp
 *Vagrants - Bandit Overhaul.esp
-*Apex Overhaul.esp
-*King-Priest.esp
+*Vagrants - Bruma Patch.esp
 *Final Boss Ascension.esp
 *WebMotherVenom.esp
 *Bleak Falls Spider - Web Mother.esp
 *Nimhe - Unique Web Mother.esp
 *ogCannibalDraugr.esp
-*DragonCultDraugr.esp
-*DragonCultDraugrUSSEP.esp
+*The Restless Dead.esp
+*TRD Patch - Cannibal Draugr.esp
+*Sjolthryn - Cannibal Draugr Patch.esp
 *AlternatePerspective.esp
 *AP - USSEP patch.esp
 *Alternate Perspective - Gate to Sovngarde Edition.esp
@@ -618,16 +606,7 @@
 *Locked Chests Have Keys.esp
 *OptimalPotionHotkeyMCM.esp
 *Lock Bashing.esp
-*SubclassesOfSkyrim.esp
-*Open World Loot.esp
-*Open World Loot - Creation Club Full Integration.esp
-*Vagrants - OWL - CC Patch.esp
-*Morrowloot Miscellania - Item Distribution.esp
-*Snazzy Black Briar Lodge - MLM patch.esp
-*Snazzy Interiors - Markarth AIO - MLM patch.esp
-*Snazzy Interiors - Riften AIO - MLM patch.esp
-*Snazzy Interiors - Whiterun AIO - MLM patch.esp
-*Snazzy Interiors - Windhelm AIO - MLM patch.esp
+*Spell Knight Armor - Vigilant Integration.esp
 *PerfectlyValidWards.esp
 *DEST_ISL.esp
 *BoundArmor.esp
@@ -642,61 +621,34 @@
 *Praedy's StavesAIO.esp
 *360 Ward.esp
 *PathsOfEmpyrean.esp
-*PoE-CCVigilEnforcerArmor-Patch.esp
-*PoE-CCAltArmorEbony-Patch.esp
+*PoE-USSEP-Patch.esp
+*PoE-CCAIO-Patch.esp
+*PoE Holy Templar Magic Patch.esp
 *PoE-Addon-MissingShields.esp
-*PoE-CCLordsMail-Patch.esp
-*PoE-CCAltArmorElven-Patch.esp
-*PoE-CCSpellKnightArmor-Patch.esp
-*PoE-CCAdvancedCrossbows-Patch.esp
-*PoE-CCAltArmorOrcishScaled-Patch.esp
-*PoE-CCAltArmorDwarven-Patch.esp
-*PoE-CCSaintsAndSeducers-Patch.esp
-*PoE-CCTheCause-Patch.esp
-*PoE-CCExpandedCrossbowPack-Patch.esp
-*PoE-CCAltArmorOrcish-Patch.esp
-*PoE-CCAltArmorIron-Patch.esp
-*PoE-CCAltArmorDaedricMail-Patch.esp
-*PoE-CCAltArmorDragonplate-Patch.esp
-*PoE-CCAltArmorDaedricPlate-Patch.esp
-*PoE-CCAltArmorDragonscale-Patch.esp
-*PoE-CCAltArmorDwarvenMail-Patch.esp
-*PoE-CCAltArmorLeather-Patch.esp
-*PoE-CCAltArmorSilver-Patch.esp
-*PoE-CCAltArmorStalhrim-Patch.esp
-*PoE-CCAltArmorSteel-Patch.esp
-*PoE-CCArcaneAccessories-Patch.esp
-*PoE-CCCurios-Patch.esp
-*PoE-CCDeadMansDread-Patch.esp
-*PoE-CCFearsomeFists-Patch.esp
-*PoE-CCFishing-Patch.esp
-*PoE-CCForgottenSeasons-Patch.esp
-*PoE-CCGhostsOfTheTribunal-Patch.esp
-*PoE-CCNecroGrimoire-Patch.esp
-*PoE-CCNetchLeatherArmor-Patch.esp
-*PoE-CCRedguardElite-Patch.esp
+*PoE-Miasma-Patch.esp
+*PoE-Natura-Patch.esp
+*PoE-MMGiantFamily.esp
+*PoE-SiegeAtIcemoth-Patch.esp
+*PoE-Immersive Sounds Compendium.esp
 *PoE-ExtendedCutSaintsAndSeducers-Patch.esp
-*PoE - AIO CC Patch.esp
-*SpellAbsorptionRework.esp
-*SpellAbsorptionRework_MCM.esp
+*PoE-BeyondSkyrimBruma-Patch.esp
+*Calibre - Paths of Empyrean.esp
 *Cure Disease Overhaul.esp
-*Thaumaturgy.esp
 *ArteFake.esp
 *Woodcutting Tweaks.esp
-*Aetherial Bloodlines.esp
 *Arena.esp
+*Aimshake.esp
+*Provenance.esp
+*Provenance - Paths of Empyrean.esp
 *LockPickingRedone.esp
-*Oregon - Diseases of Skyrim.esp
-*Stormcrown.esp
-*Siege at Icemoth - Stormcrown.esp
-*ksws07_stormcrown_patch.esp
-*Stormcrown - Capstone Perk Swap.esp
-*Stormcrown - Dragon Aspect Overhaul.esp
+*Reliquary of Myth.esp
 *Journey of Mortal.esp
 *Stress and Fear.esp
 *Journey of Mortal - Stress and Fear Patch.esp
 *StressAndFearUI.esp
-*Vestige.esp
+*Realistic AI Detection 3 - Medium Interior, Medium Exterior.esp
+*SpellAbsorptionRework.esp
+*SpellAbsorptionRework_MCM.esp
 *DragonWar.esp
 *DragonWarAudioOverhaulSkyrim.esp
 *DragonWarDeadlySpellImpacts.esp
@@ -724,24 +676,25 @@
 *Press E To Heal Followers.esp
 *Simple Follower Framework.esp
 *Simple Follower Framework - 3DNPC Patch.esp
-*Manbeast.esp
+*Growl - Werebeasts of Skyrim.esp
 *Sacrilege - Minimalistic Vampires of Skyrim.esp
 *SunAffectsNPCVampires.esp
+*SunAffectsNPCVampires-Hooded.esp
 *VampireFeedingTweaks.esp
 *Aetherium Forge Destroys Items.esp
 *AFDI - CC Saints and Seducers Creatures Patch.esp
 *Wintersun - Faiths of Skyrim.esp
+*Flow-TG and Wintersun.esp
 *Wintersun - GotT Patch.esp
 *Wintersun - GotT - SDA Combo Patch.esp
-*Flow-TG and Wintersun.esp
 *man_Sithis_WintersunPatch.esp
 *man_DaedricShrines_Wintersun_Patch.esp
-*man_DaedricShrines - The Only Cure patch by Xtudo.esp
 *TOCQE - Wintersun patch.esp
 *TOCQE - Wintersun - Daedric Shrines Xtudo patch.esp
-*TWDQE - Wintersun patch.esp
 *Wintersun - Auri Patch.esp
 *GHTE - Wintersun Patch.esp
+*TWDQE - Wintersun patch.esp
+*Alpine Forest - Wintersun Patch.esp
 *CoinWeight.esp
 *Gourmet.esp
 *GourmetUSSEP.esp
@@ -749,8 +702,10 @@
 *GourmetFishing.esp
 *GourmetECSS.esp
 *Gourmet - petnhound.esp
+*Provenance - Gourmet.esp
 *C.O.I.N.esp
 *C.O.I.N. - The Cause Patch.esp
+*C.O.I.N. - Beyond Skyrim Patch.esp
 *M.I.N.T.esp
 *DominionUsesSancar.esp
 *WindhelmUsesUlfrics.esp
@@ -767,8 +722,9 @@
 *HonedMetal.esp
 *Isobel Responses.esp
 *Threads of the North.esp
-*ColdBreathNG.esp
+*Threads of the North - Paths of Empyrean Patch.esp
 *SurvivalModeImproved.esp
+*Cure Disease Overhaul - Survival Mode Improved Patch.esp
 *Bathing in Skyrim.esp
 *Bathing in Skyrim - First Person Messages.esp
 *Malignis Sound FX.esp
@@ -787,16 +743,16 @@
 *Camping Plus Plus - ECSS Map Marker Addon.esp
 *Camping Plus Plus - Deadlands Map Marker Addon.esp
 *Camping Plus Plus - Vanilla Map Marker Additions.esp
-*Camping Plus Plus - Diverse Chopping Blocks Patch.esp
 *Camping Plus Plus - Vigilant Map Marker Addon.esp
-*Woodcutting Tweaks - Nature of the Wildlands Patch.esp
-*Woodcutting Tweaks - Apsens Ablaze Patch.esp
 *Camping Plus Plus - Woodcutting Tweaks Integration.esp
+*Camping Plus Plus - Bruma City Check Addon.esp
+*Camping Plus Plus - Bruma Map Marker Addon.esp
 *Journeyman.esp
 *Camping Plus Plus - Journeyman Integration.esp
 *Tears of Kyne.esp
 *Tears of Kyne - Gourmet Patch.esp
 *Tears of Kyne - M.I.N.T. Patch.esp
+*Tears of Kyne - Bruma - M.I.N.T Combo Patch.esp
 *LightsOn.esp
 *LightsOn - Physics Patch.esp
 *AI Overhaul.esp
@@ -811,16 +767,15 @@
 *NPCs_Wear_Amulets_Of_Mara.esp
 *NPCs_Wear_Amulets_Of_Mara - SDA Patch.esp
 *NPCsWearWeddingBands.esp
-*Inns Can Be Closed.esp
 *WeddingBand.esp
-*Name Randomizer UI.esp
+*Improved Innkeepers + Dragonborn.esp
 *Take a Nap.esp
 *Sanctified Stolen Goods.esp
 *Paragliding.esp
 *SkyrimRevoiced.esp
 *SkyrimsGotTalent-Bards.esp
-*SGT - Auri Bard Addon.esp
 *Revoiced SkyrimsGotTalent.esp
+*SGT - Auri Bard Addon.esp
 *SkyrimsGotTalent - Free Movement.esp
 *SkyrimsGotTalent_AnimAddon.esp
 *SGT_FreeMovement_Anim.esp
@@ -828,16 +783,16 @@
 *SkyrimsGotTalent-Bards_3dnpc.esp
 *Use Those Blankets.esp
 *WindhelmSegregation.esp
+*WindhelmSegregation - M.I.N.T. Patch.esp
 *SkyrimReputation_SSE.esp
 *Skyrim Reputation Patch.esp
-*SkyrimReputation_SSE_Wintersun.esp
 *Skyrim Reputation Improved.esp
 *Skyrim Reputation priority fix.esp
 *Skyrim Reputation - Heart of Dibella.esp
 *Skyrim Reputation - Innocence Lost.esp
-*Skyrim Reputation - Manbeast patch.esp
 *Skyrim Reputation - Sacrilege Patch.esp
 *Skyrim Reputation - The Taste of Death Patch.esp
+*SkyrimReputation_SSE_Wintersun.esp
 *DF - Official Creature Pack.esp
 *DF - Official Humanoid Pack.esp
 *DF - Xtudo Creature Pack - ccbgssse003-zombies.esp
@@ -847,41 +802,6 @@
 *Next-Gen Decapitations.esp
 *Sanguine Symphony.esp
 *Sanguine Symphony - Sound Patch.esp
-*milfactory asset hub.esp
-*NPC Appearances Merged.esp
-*NPC Appearances Merged - Textures0.esp
-*NPC Appearances Merged0.esp
-*NPC Appearances Merged1.esp
-*Women of Whiterun Hold.esp
-*PAN_Nameless - Vampires.esp
-*Snow Flower Elisif.esp
-*Aela replacer by AlenVex.esp
-*Nihility - Serana.esp
-*CamillaDF.esp
-*LydiaDF.esp
-*EolaDF.esp
-*illiaDF.esp
-*YsoldaDF.esp
-*FuraBDF.esp
-*Jordis of Solitude - SerketHetyt's Housecarls.esp
-*SerketHetyt's Sapphire Overhaul.esp
-*WeelBones' Vex Overhaul.esp
-*Far-Shield - WeelBones' Svana Replacer.esp
-*Saadia - WeelBones' Overhaul.esp
-*Chaosmancer - WeelBones Faralda Replacer.esp
-*AshThorn - WeelBones' Irileth Overhaul.esp
-*Project ja-Kha'jay- Khajiit Diversity.esp
-*DapperDeliveries_CourierOverhaul.esp
-*RSChildren.esp
-*RSChildrenHP.esp
-*BretonNPCsHaveElvenEars.esp
-*SaintsAndSeducersSECOverhaul.esp
-*Milfactory Colette.esp
-*Milfactory Jenassa.esp
-*Milfactory Hamal.esp
-*Milfactory Orla.esp
-*Milfactory Anwen.esp
-*Milfactory Senna.esp
 *Snazzy Drelas Cottage - 3DNPC patch.esp
 *Snazzy Interiors - Frostfruit Inn - 3DNPC patch.esp
 *Snazzy Interiors - Markarth AIO - 3DNPC patch.esp
@@ -896,44 +816,33 @@
 *JKs Dark Brotherhood Sanctuary - Destroy the Dark Brotherhood Quest Expasnion patch.esp
 *JKs Dark Brotherhood Sanctuary - Man Sithis Statue patch.esp
 *JKs Dark Brotherhood Sanctuary - Wintersun patch.esp
-*Imperial Castles of Skyrim.esp
-*Imperial Castles of Skyrim - Alternate Perspective patch.esp
-*Medieval Towers of Skyrim.esp
-*Medieval Castles of Skyrim Patch.esp
 *ReimperializedAbandonedPrison.esp
-*Imperial Castles of Skyrim - Reimperialized Abandoned Prison.esp
 *Reimperialized Abandoned Prison - Kaidan Revoices patch.esp
 *Abandoned Prison Start - Reimperialized Patch.esp
 *JKs Castle Volkihar - Atlas Map Markers patch.esp
 *JKs Castle Volkihar - Book Covers Skyrim patch.esp
 *JKs Castle Volkihar - CC Fishing patch.esp
-*JKs Castle Volkihar - Nature of the Wild Lands patch.esp
-*Imperial Castles of Skyrim - JK's Castle Volkihar patch.esp
 *DawnGuardDoors.esp
 *JK's Fort Dawnguard.esp
-*fortdawnguardimmersive.esp
-*JK's Fort Dawnguard - IFD Patch.esp
-*JKs Fort Dawnguard IFD - Aspens Ablaze patch.esp
-*JKs Fort Dawnguard IFD - Praedys Dawnguard Doors patch.esp
-*JK's Fort Dawnguard - IFD Addon.esp
-*Mihail Rooster - Immersive Fort Dawnguard patch.esp
-*JK's Fort Dawnguard IFD - Mihail Chickens and Chicks patch.esp
+*ClefJ's Fort Dawnguard.esp
+*JKs-ClefJs Fort Dawnguard.esp
+*JKs-ClefJs Fort Dawnguard - USSEP patch.esp
+*JKs-ClefJs Fort Dawnguard - Auri patch.esp
+*JKs-ClefJs Fort Dawnguard - Praedys Dawnguard Doors patch.esp
+*JKs-ClefJs Fort Dawnguard - SDA patch.esp
 *The Chantry.esp
 *Ivy Stendarrs Beacon Overhaul.esp
 *Ivy Stendarrs Beacon Overhaul - Solitude Temple Frescoes Patch.esp
-*Ivy Stendarrs Beacon Overhaul - Imperial Castles of Skyrim Patch.esp
 *Ivy Stendarrs Beacon Overhaul - Knight of the North Patch.esp
 *Ivy Stendarr Beacon Overhaul - 3DNPC Patch.esp
 *Ivy Stendarrs Beacon Overhaul - Vigilant Patch.esp
 *JK's High Hrothgar.esp
 *Mage Towers of Skyrim.esp
-*Mage Towers of Skyrim - NOTWL - Patch.esp
 *Skyrim Bandit Expansion.esp
 *Locked Chests Have Keys - SBE - No Falkreath Addon patch.esp
 *RiverwoodBandits.esp
 *RiverwoodBandits - CC Iron Plate Addon.esp
 *Bannermist.esp
-*Nature of the Wildlands - Bannermist Snozz.esp
 *BleakFallsBarrow.esp
 *BleakTower.esp
 *BrokenFang.esp
@@ -941,25 +850,19 @@
 *Embershard.esp
 *Fort Dunstad.esp
 *Fort Dunstad - Book Covers Patch.esp
-*Medieval Towers - Fort Dunstad Patch.esp
 *Fort Fellhammer.esp
 *Navigator - Snozz Fort Fellhammer Patch.esp
-*Fort Fellhammer - Imperial Castles of Skyrim.esp
 *Fort Greymoor.esp
 *Navigator - Snozz's Fort Greymoor.esp
-*Fort Greymoor - Imperial Castles of Skyrim Patch.esp
-*Medieval Towers - Fort Greymoor Patch.esp
 *HaltedStream.esp
 *Redoran.esp
 *Navigator - Snozz Redoran's Retreat Patch.esp
 *Robbers Gorge.esp
 *SMIM - Robbers Gorge Patch.esp
-*Imperial Castles - RobbersGorge Patch.esp
 *Shimmermist.esp
 *SilentMoons.esp
 *Snowpoint.esp
 *Sunderstone.esp
-*Nature of the Wildlands - Sunderstone.esp
 *Navigator - Snozz Sunderstone Patch.esp
 *Sunderstone - 3DNPCs patch.esp
 *Sunderstone - Creation Cave Arms of Chaos Patch.esp
@@ -972,28 +875,17 @@
 *Riverside Treehouse - Use Those Blankets patch.esp
 *Riverside Treehouse - Occlusion Addon.esp
 *Lyras Slumber.esp
-*Lyras Slumber - Nature of the Wildlands patch.esp
 *Mirele Bismath Reborn.esp
 *MireleBismathReborn_InteriorFixes.esp
 *Winter Cove.esp
 *Bells of Skyrim.esp
-*ETaC - Complete.esp
-*ETaC - Complete AI Overhaul Patch.esp
-*Modpocalypse NPCs (v3) ETaC - Complete.esp
-*Missives - ETAC Dawnstar Patch.esp
-*COMAP Khajiit Caravans - ETAC Complete Patch.esp
-*ETaC - Complete CC Patch Fish.esp
-*ETaC Complete - Nature of the Wildlands Patch.esp
-*JKs Dark Brotherhood Sanctuary - ETaC Complete patch.esp
-*Snazzy Interiors - Frostfruit Inn - ETaC Complete patch.esp
-*Lux Via - ETAC Complete Patch.esp
-*Snazzy Black Briar Lodge - Aspens Ablaze patch.esp
-*Snazzy Black Briar Lodge - Daedric Shrines patch.esp
+*Snazzy Dawnstar Jarl's Longhouse - USSEP patch.esp
+*Snazzy Dawnstar Jarl's Longhouse - AI Overhaul patch.esp
+*Snazzy Morthal Jarl's Longhouse - AI Overhaul patch.esp
 *Mihail Rooster - Snazzy Black Briar Lodge patch.esp
 *Mihail Rooster - Hendraheim - Tweaks and Enhancements patch.esp
 *JK's Markarth Outskirts.esp
 *JK's Markarth Outskirts - Lite.esp
-*JKs Markarth Outskirts - Nature of the Wild Lands patch.esp
 *JKs Markarth Outskirts - CC Fishing patch.esp
 *Markarth Side - Resort City.esp
 *Markarth - City of Stone.esp
@@ -1019,10 +911,6 @@
 *Riften Trees.esp
 *TMDRiftLeaves.esp
 *RYFTEN DOWN.esp
-*RYFTEN - Pathway.esp
-*RYFTEN - Defenses Canal West Side North.esp
-*RYFTEN - Defenses Canal West Side South.esp
-*FYX - Riften - Window Consistency.esp
 *Riften Gate Restored.esp
 *AlternativeRiften.esp
 *Alternative Riften - Riften Gate Restored - Patch.esp
@@ -1035,38 +923,34 @@
 *JKs Bee and Barb - AI Overhaul Patch.esp
 *JKs Bee and Barb - 3DNPC Patch.esp
 *JKs Bee and Barb - Vigilant patch.esp
-*RYFTEN - Pathway x JK's The Bee and Barb PATCH.esp
 *JK's Haelga's Bunkhouse.esp
 *JKs Haelgas Bunkhouse - AI Overhaul patch.esp
 *JKs Haelgas Bunkhouse - 3DNPC Patch.esp
 *JKs Haelgas Bunkhouse - Solitude and Temple Frescoes patch.esp
 *JKs Haelgas Bunkhouse - SDA Patch.esp
-*Missives - Ryften Pathway and Jks Bee and Barb Patch.esp
 *JK's Elgrims Elixirs.esp
 *JKs Elgrims Elixirs - Bee and Barb Patch.esp
 *Navigator - JK BeeBarb + JK Elgrims Patch.esp
 *JK's Mistveil Keep.esp
 *JKs Mistveil Keep - AI Overhaul Patch.esp
 *JKs Mistveil Keep - 3DNPC Patch.esp
-*JKs Mistveil Keep - Aspens Ablaze patch.esp
 *JK's The Pawned Prawn.esp
 *JK's The Ragged Flagon.esp
 *JKs Ragged Flagon - USSEP Patch.esp
 *JKs Ragged Flagon - AI Overhaul Patch.esp
-*JKs Ragged Flagon - Aspens Ablaze patch.esp
 *JK's Temple of Mara.esp
 *JKs Temple of Mara - AI Overhaul Patch.esp
 *JKs Temple of Mara - 3DNPC Patch.esp
 *JKs Temple of Mara - Solitude and Temple Frescoes patch.esp
-*JKs Temple of Mara - Nature of the Wild Landspatch.esp
 *JK's Thieves Guild.esp
 *GG's Thieves Guild Headquarters.esp
 *JKsGGs Thieves Guild HQ.esp
 *JKsGGs Thieves Guild HQ - USSEP patch.esp
 *JKsGGs Thieves Guild HQ - Daedric Shrines patch.esp
-*JKsGGs Thieves Guild HQ - Nature of the Wild Lands patch.esp
 *Ivy Riften Docks Overhaul - JK's The Pawned Prawn Patch.esp
 *Ivy Riften Docks Overhaul - GG's Thieves Guild Headquarters Patch.esp
+*Snazzy Black Briar Lodge - Daedric Shrines patch.esp
+*Snazzy Black Briar Lodge - Aspens Ablaze patch.esp
 *Snazzy Interiors - Riften AIO - CC Fishing patch.esp
 *Snazzy Interiors - Riften AIO - CC Gray Cowl Returns patch.esp
 *Snazzy Interiors - Riften AIO - JKsGGs Thieves Guild HQ patch.esp
@@ -1080,8 +964,6 @@
 *Grand Solitude - Alternate Perspective patch.esp
 *Grand Solitude - Bears of the North patch.esp
 *Grand Solitude - 3DNPC patch.esp
-*Grand Solitude - Missives patch.esp
-*Grand Solitude - Nature of the Wild Lands patch.esp
 *Grand Solitude - Skyrim Cut Content Restoration patch.esp
 *Grand Solitude - Solitude and Temple Frescoes Complete ESL No Lanterns patch.esp
 *Solitude Flags on the Towers SSE.esp
@@ -1100,10 +982,10 @@
 *JKs Solitude Outskirts - SMIM patch.esp
 *JKs Solitude Outskirts - Atlas Map Markers patch.esp
 *JKs Solitude Outskirts - CC Fishing patch.esp
-*JKs Solitude Outskirts - Nature of the Wild Lands patch.esp
 *JKs Solitude Outskirts - Solitude Docks Updated patch.esp
 *JKs Solitude Outskirts - Grand Solitude patch.esp
 *JKs Solitude Outskirts - Grand Solitude + Solitude Flags patch.esp
+*Grand Solitude - Lighten Addon - JKs Solitude Outskirts patch.esp
 *BluePalaceTerrace-AI Overhaul-patch.esp
 *GS-JKSDO-BO Patch.esp
 *JKs BPT - AI Overhaul patch.esp
@@ -1119,7 +1001,6 @@
 *Grand Solitude - JKs Bards College patch.esp
 *Grand Solitude - JKs Bards College + AI Overhaul patch.esp
 *Grand Solitude - JKs Bards College + 3DNPC patch.esp
-*Grand Solitude - JKs Bards College + NotWL patch.esp
 *Grand Solitude - Remiel patch.esp
 *Grand Solitude - Flora Additions - Waterplants patch.esp
 *JK's Radiant Raiment.esp
@@ -1132,16 +1013,12 @@
 *JKs Winking Skeever - AI Overhaul Patch.esp
 *JKs Winking Skeever - Fishing Patch.esp
 *JKs Winking Skeever - Immersion Patch.esp
-*JKs Winking Skeever - Nature of the Wild Landspatch.esp
 *Snazzy Grand Solitude.esp
 *Snazzy Proudspire Manor - 3DNPC patch.esp
 *Snazzy Proudspire Manor - AI Overhaul patch.esp
 *Snazzy Proudspire Manor - USSEP patch.esp
 *WindhelmFakeWindowsFix.esp
-*Windhelm Bridge Revived.esp
-*Windhelm Bridge Revived - BOS Snowy Bridge.esp
 *WindhelmSSE.esp
-*Windhelm Bridge Revived - Capital Windhelm Expansion.esp
 *Capital Windhelm Expansion - SK Unique Signs Patch.esp
 *CapitalWindhelmExpansion - USSEP.esp
 *WindhelmUsesUlfrics - Capital Windhelm Patch.esp
@@ -1154,17 +1031,19 @@
 *Windhelm Is Snowy - Capital Windhelm.esp
 *CWE_Windhelm - BoS Patch.esp
 *Snazzy Interiors - Windhelm AIO - Capital Windhelm patch.esp
+*The Citadel of Snow - The Windhelm Bridge Reforged.esp
 *JK's Palace of the Kings.esp
 *JKs Palace of the Kings - USSEP Patch.esp
 *JKs Palace of the Kings - AI Overhaul patch.esp
 *JKs Palace of the Kings - Civil War Champions - Reduced Cut patch.esp
 *JKs Palace of the Kings - Capital Windhelm Expansion patch.esp
+*CivilWarQuestlineFixedAF - JK's Palace of the Kings Patch.esp
 *Snazzy Interiors - JKs Palace of the Kings.esp
 *Snazzy Interiors - JKs Palace of the Kings - 3DNPC patch.esp
 *Snazzy Interiors - JKs Palace of the Kings - USSEP patch.esp
-*Snazzy Interiors - JKs Palace of the Kings - MLM patch.esp
 *Snazzy Interiors - JKs Palace of the Kings - Skyrim Silver Currency Swapper patch.esp
-*Snazzy Interiors - JKs Palace of the Kings - Nature of the Wild Lands patch.esp
+*Snazzy Interiors - JKs Palace of the Kings - Vigilant patch.esp
+*Snazzy Interiors - JKs Palace of the Kings - Aspens Ablaze patch.esp
 *JK's Candlehearth Hall.esp
 *JKs Candlehearth Hall - 3DNPC Patch.esp
 *JKs Candlehearth Hall - AI Overhaul Patch.esp
@@ -1191,7 +1070,6 @@
 *SurWR.esp
 *Fixed Meshes for Capital Whiterun Expansion.esp
 *AIO - CWrE Patch.esp
-*Nature of the Wild Lands - Capital Whiterun patch.esp
 *JKs Drunken Huntsman - CWrE Patch.esp
 *Kynareth Replaces Talos - Capital Whiterun Patch.esp
 *Roastlawyer's Restored Whiterun Defences.esp
@@ -1210,14 +1088,14 @@
 *Ivy - Whiterun - Well Overhaul - Capital Whiterun Patch.esp
 *Ivy Rustic Whiterun.esp
 *Whiterun - Circle of Kynareth.esp
-*Whiterun Ivy Addon.esp
 *Ryn's Western Watchtower.esp
 *Ryn's Western Watchtower - USSEP patch.esp
-*Nature of the Wild Lands - Ryn's Western Watchtower patch.esp
-*Imperial Castles of Skyrim - Ryn's Watchtower patch.esp
+*Alpine Forest - Ryn's Western Watchtower Patch.esp
 *Watchmans_SecondaryLocations.esp
 *Watchman's Whiterun - Secondary Locations - CC Necromantic Grimoire patch.esp
 *Watchman's Whiterun Secondary Locations - Fixes.esp
+*Watchman's Whiterun Secondary Locations - Alpine Forest patch.esp
+*Whiterun Basement Fix.esp
 *JK's Arcadia's Cauldron.esp
 *JKs Arcadias Cauldron - USSEP Patch.esp
 *JKs Arcadias Cauldron - AI Overhaul Patch.esp
@@ -1255,12 +1133,9 @@
 *JK's & Redbag's Dragonsreach Patch.esp
 *Praedystaves - JK's Dragonsreach Patch.esp
 *Snazzy Interiors - JKs Dragonsreach.esp
-*Snazzy Interiors - JKs Dragonsreach - USSEP patch.esp
 *Snazzy Interiors - Whiterun AIO - AI Overhaul patch.esp
-*Snazzy Interiors - JKs Dragonsreach - Nature of the Wild Lands patch.esp
 *RynsWhiterunCityLimits.esp
 *Ryn's CIty Limits - Lite Patch.esp
-*Ryns Whiterun City Limits - Nature of the Wild Lands patch.esp
 *Snazzy Honningbrew Meadery - Ryn's Whiterun City Limits patch.esp
 *Ryns Whiterun City Limits - CC Fishing patch.esp
 *Ryns Whiterun City Limits - Tundra Homestead Patch.esp
@@ -1268,28 +1143,13 @@
 *Ryns Whiterun City Limits - Capital Whiterun patch.esp
 *Restored WR Defences - Ryn's Whiterun City Limits Patch.esp
 *Restored WR Defences - Capital Whiterun and Ryns WR City Limits Patch.esp
-*OCW_Obscure's_CollegeofWinterhold.esp
-*OCW Miscellaneous Loot Rebalance.esp
-*OCW_BCS_FEPatch.esp
-*OCW_AO_FEPatch.esp
-*OCW_AMM-SE_FEPatch.esp
-*OCW_MCW Flying Books.esp
-*ocw door fix.esp
-*OCW_BrazierReplacer.esp
-*Modpocalypse NPCs (v3) Obscure's College of Winterhold.esp
-*JKs College of Winterhold - OCW Patch.esp
-*JKs CoW - OCW - CC Arcane Archer Patch.esp
-*JKs CoW - OCW - CC Wild Horses Patch.esp
-*JKs CoW - OCW - CC Goldbrand Patch.esp
-*JKs CoW - OCW - AI Overhaul Patch.esp
-*JKs CoW - OCW - 3DNPC Patch.esp
-*JKs CoW - OCW - Loot Rebalance patch.esp
-*JKs CoW - OCW - MLM Patch.esp
-*JKs CoW - OCW - Aspens Ablaze Patch.esp
-*JKs CoW - OCW - Nature of the Wild Lands patch.esp
-*JKs CoW - OCW - ToK Patch.esp
-*JKs CoW - OCW - Solitude and Temple Frescoes ESL No Lanterns patch.esp
-*Praedy's WinterholdCollegeBanner.esp
+*JKs College of Winterhold - USSEP patch.esp
+*JKs College of Winterhold - 3DNPC Patch.esp
+*JKs College of Winterhold - AI Overhaul Patch.esp
+*JKs College of Winterhold - Book Covers Skyrim patch.esp
+*JKs College of Winterhold - CC - Goldbrand Patch.esp
+*JKs College of Winterhold - Remiel patch.esp
+*JKs College of Winterhold - Tools of Kagrenac Patch.esp
 *Praedy's MageStatueFX.esp
 *COTN - Winterhold.esp
 *The Great City of Winterhold v4.esp
@@ -1297,14 +1157,14 @@
 *TGCotN Winterhold - AI Overhaul patch.esp
 *TGC Winterhold - Atlas Map Markers patch.esp
 *TGC Winterhold - Mihail House Cats patch.esp
-*TGC Winterhold - Missives patch.esp
 *TGC Winterhold - Snazzy Interiors - Winterhold AIO patch.esp
 *TGC Winterhold - 3DNPC patch.esp
 *TGC Winterhold - COW Quest Expansion Patch.esp
-*TGC Winterhold - JKs CoW - OCW Patch.esp
 *TGCotN Winterhold - Snazzy Interiors - Winterhold AIO + AI Overhaul patch.esp
+*TGC Winterhold - JKs CoW Patch.esp
 *Threads of the North - The Great City Of Winterhold Patch.esp
 *The Great City of Winterhold V4 - Better Occlusion Planes.esp
+*Missives - Boards Redo - TGC Winterhold Patch.esp
 *Mihail Rooster - Great City of Winterhold patch.esp
 *JK's Raven Rock.esp
 *JKs Raven Rock - USSEP patch.esp
@@ -1314,9 +1174,7 @@
 *JKs Raven Rock - Atlas Map Markers patch.esp
 *JKs Raven Rock - Daedric Shrines patch.esp
 *JKs Raven Rock - Snazzy Raven Rock AIO patch.esp
-*JKs Raven Rock - Missives patch.esp
 *JKs Raven Rock - Morrowind Mint patch.esp
-*JKs Raven Rock - Nature of the Wild Lands patch.esp
 *JKs Raven Rock - Miasma patch.esp
 *Snazzy Interiors - Raven Rock AIO - USSEP patch.esp
 *Snazzy Interiors - Raven Rock AIO - AI Overhaul patch.esp
@@ -1347,10 +1205,8 @@
 *COTN Falkreath - CC - Fishing Patch.esp
 *COTN Falkreath - SK Unique Signs Patch.esp
 *COTN Falkreath - Cut Content Restoration patch.esp
-*COTN Falkreath - Missives patch.esp
 *COTN Falkreath - Bring Meeko to Lod Patch.esp
 *COTN Falkreath - Lucien Patch.esp
-*COTN Falkreath - Nature of the Wildlands patch.esp
 *COTN Falkreath Center Tree Replacer.esp
 *COTN Falkreath - Snazzy Interiors Falkreath AIO patch.esp
 *COTN Falkreath - Solitude and Temple Frescoes ESL No Lanterns Patch.esp
@@ -1364,9 +1220,7 @@
 *Great Town of Ivarstead - AI Overhaul Patch.esp
 *Great Town of Ivarstead - 3DNPC Patch.esp
 *Great Town of Ivarstead - Atlas Map Markers Patch.esp
-*Great Town of Ivarstead - Aspens Ablaze patch.esp
 *Great Town of Ivarstead - Redguard Elite Armaments Patch.esp
-*Great Town of Ivarstead - Nature of the Wild Lands patch.esp
 *ARA_Ivarstead NPC replacer.esp
 *The Great Town of Ivarstead - Better Occlusion.esp
 *Ivarstead Well Addon.esp
@@ -1375,12 +1229,7 @@
 *Great Town of Karthwasten - USSEP Patch.esp
 *Great Town of Karthwasten - AI Overhaul Patch.esp
 *Great Town of Karthwasten - 3DNPC Patch.esp
-*Great Town of Karthwasten - Nature of the Wild Lands patch.esp
-*Great Town of Karthwasten - ETaC Complete patch.esp
 *Great Town of Karthwasten - Atlas Map Markers patch.esp
-*Great Town of Karthwasten - ETAC Occlusion Addon.esp
-*Great Town of Karthwasten - ETaC Complete + AI Overhaul patch.esp
-*Great Town of Karthwasten - ETaC Complete + NotWL patch.esp
 *Mihail Rooster - Great Town of Karthwasten patch.esp
 *Snazzy Interiors - Karthwasten Hall - The Great Town of Karthwasten patch.esp
 *Snazzy Interiors - Karthwasten Hall - 3DNPC (TGTK) patch.esp
@@ -1389,9 +1238,21 @@
 *Great Village of Kynesgrove - 3DNPC Patch.esp
 *Great Village of Kynesgrove - Atlas Map Markers Patch.esp
 *Great Village of Kynesgrove - CC - Fishing Patch.esp
-*Great Village of Kynesgrove - ETaC Patch.esp
-*Great Village of Kynesgrove - RS Children Patch.esp
-*Modpocalypse NPCs (v3) The Great Village of Kynesgrove.esp
+*Great Village of Kynesgrove - Skyrim Cut Content Restoration patch.esp
+AI Overhaul  - Thieves Guild Plus Plus patch.esp
+COTN - Falkreath - Thieves Guild Plus Plus patch.esp
+Great Village of Karthwasten - Thieves Guild Plus Plus patch.esp
+Snazzy Dawnstar AIO - Thieves Guild Plus Plus patch.esp
+Snazzy Falkreath AIO - Thieves Guild Plus Plus patch.esp
+Snazzy Frostfruit Inn - Thieves Guild Plus Plus patch.esp
+Snazzy Morthal AIO - Thieves Guild Plus Plus patch.esp
+Snazzy Morthal Jarl's Longhouses - Thieves Guild Plus Plus patch.esp
+Snazzy Rorik's Manor - Thieves Guild Plus Plus patch.esp
+Snazzy Winterhold AIO - Thieves Guild Plus Plus patch.esp
+The Great City of Winterhold - Thieves Guild Plus Plus patch.esp
+TGCOTN Winterhold - Thieves Guild Plus Plus patch.esp
+The Great Town of Ivarstead - Thieves Guild Plus Plus patch.esp
+The Great Village of Kynesgrove - Thieves Guild Plus Plus patch.esp
 *Nightgate Inn - An Overhaul.esp
 *Nightgate Inn - HPH Patch.esp
 *JK's Nightgate Inn.esp
@@ -1399,7 +1260,6 @@
 *Nightgate - JK - Patch.esp
 *Missile Riverwood Dock Addon.esp
 *Missile Riverwood Dock - CC Fishing Patch.esp
-*Missile Riverwood Docks - ETAC Complete Patch.esp
 *Ivy Riverwood Overhaul.esp
 *Ivy Riverwood Overhaul - USSEP Patch.esp
 *Ivy Riverwood Overhaul - AI Overhaul.esp
@@ -1408,11 +1268,9 @@
 *Ivy Riverwood Overhaul - Skybound Underhang Camp Patch.esp
 *Ivy Riverwood Overhaul - Extra Critter Spawn Disabler.esp
 *Ivy Riverwood Overhaul - No Map Markers.esp
-*Ivy Riverwood Overhaul - Ashe - Crystal Heart.esp
+*Ivy Riverwood Overhaul - Missile Riverwood Dock Addon Patch.esp
 *Ivy Riverwood Overhaul - Willow Tree Patch.esp
-*Ivy Riverwood Overhaul - ETAC Complete Patch.esp
-*Ivy Riverwood Overhaul - ETAC Complete - Riverwood Docks.esp
-*Ivy Riverwood Overhaul - ETAC Complete - NOTWL Patch.esp
+*Ivy Riverwood Overhaul - Natural Waterfalls.esp
 *Threads of the North - Ivy Riverwood Overhaul Patch.esp
 *Ryn's Gerdur's House.esp
 *Ryn's Gerdur's House - USSEP patch.esp
@@ -1425,17 +1283,29 @@
 *JK's Riverwood Trader.esp
 *JK's Riverwood Trader - Thieves Guild Plus Plus patch.esp
 *RiverwoodEdge.esp
-*Riverwood Edge - Add on - NotWL.esp
+*Riverwood Edge - Add on - NotWL standalone.esp
+*Better Help.esp
+*Convenient Reading.esp
+*Character Menu SE.esp
+*CMSE Thane.esp
+*C.O.C.K.S.Enhanced.esp
+*NeaterCookingCategories.esp
+*HotkeyReminder.esp
+*Hotkey Reminder Prompt.esp
+*PhotoMode.esp
+*Quick Item Transfer.esp
+*QuickLootIE.esp
+*Dragonborns Bestiary.esp
+*The Dragonborn's Fishiary.esp
+*StartMenuRedesigned.esp
 *Lund's Hut Overhaul.esp
 *Lund's Hamlet - CC Alternative Armors Silver - Patch.esp
 *Lund's Hamlet - 3DNPC - Patch.esp
-*Lund's Hamlet - ETAC Complete - Patch.esp
-*Lund's Hamlet - NOTWL - Patch.esp
 *Snazzy Interiors - Frostfruit Inn - AI Overhaul patch.esp
-*RedBag's Shor's Stone.esp
-*RedBag's Shor's Stone - USSEP.esp
-*RedBag's Shor's Stone - AI Overhaul.esp
-*RedBag's Shor's Stone - Mihail Chickens and Chicks.esp
+*The Great Town of Shor's Stone.esp
+*Great Town of Shor's Stone - Redguard Elite Armaments Patch.esp
+*Great Town of Shor's Stone - Atlas Map Makers Patch.esp
+*Mihail Rooster - Great Town of Shor's Stone patch.esp
 *Gonz - Stonehills ReRe-imagined.esp
 *Gonz - Stonehills ReRe - AI Overhaul.esp
 *Gonz - Stonehills ReRe - Jay College.esp
@@ -1445,21 +1315,17 @@
 *Great Village of Old Hroldan - CC - Fishing Patch.esp
 *TGC Old Hroldan Miner's House Fix.esp
 *Ryn's Farms.esp
-*Nature of the Wild Lands - Ryn's Farms patch.esp
 *Ryns_Farms_-_USSEP_patch.esp
 *Ivy Riften Docks Overhaul - Ryn's Farms Patch.esp
 *Ivy Riften Docks Overhaul - Ryn's Farms - GG's Thieves Guild Headquarters Patch.esp
 *Ryn's Standing Stones.esp
 *Ryn's Standing Stones - USSEP patch.esp
 *Ryn's Standing Stones - Leaps of Faith Patch.esp
-*Ryn's Standing Stones - Aspens Ablaze Patch.esp
-*Ryn's Standing Stones - ETaC Complete Patch.esp
-*Nature of the Wildlands - Ryn's Standing Stones.esp
 *StandingSoundStones_Ryns Patch.esp
 *Ryn's_Standing_Stones_Ryn's_Farms_PATCH.esp
 *Angis Camp Overhaul.esp
-*Mihail Rooster - Angis Camp Overhaul patch.esp
 *Angis Camp Overhaul - SMIM patch.esp
+*Mihail Rooster - Angis Camp Overhaul patch.esp
 *Dynamic Boats at Docks.esp
 *Dynamic Boats at Docks - JKs Solitude Outskirts Patch.esp
 *Dynamic Boats at Docks - CC Fishing Patch.esp
@@ -1467,11 +1333,9 @@
 *Dynamic Boats at Docks - JK's Raven Rock.esp
 *Dynamic Boats at Docks - Solitude Docks Patch.esp
 *Dynamic Boats at Docks - JKs Solitude Outskirts + Solitude Docks Patch.esp
-*Dynamic Boats at Docks - ETaC - Complete.esp
 *Dynamic Boats at Docks - Capital Windhelm Expansion Addon.esp
 *Gonz - POINC15 - Lovers Cabin.esp
 *Gonz - POIPF13 - Fishers Retreat.esp
-*Gonz - POIPF13 - NOTWL Patch.esp
 *Gonz - POI19 - Pinepeak Cabin.esp
 *Gonz - POITundra08 - Fishing Shack.esp
 *Gonz - POI19 - Pinepeak Cabin - Book Covers Patch.esp
@@ -1481,34 +1345,17 @@
 *ImmersiveFlyingBooks - JK's Elgrims Elixirs Patch.esp
 *ImmersiveFlyingBooks - JK's Dragonsreach Patch.esp
 *ImmersiveFlyingBooks - JK's Blue Palace Patch.esp
-*ImmersiveFlyingBooks - Arcaneum Patch.esp
 *ImmersiveFlyingBooks - JK's The Hag's Cure Patch.esp
 *ImmersiveFlyingBooks - JK's Arcadia's Cauldron Patch.esp
 *Meekos Shack Reborn.esp
 *Redwater Den - Exterior Overhaul.esp
 *RedBag's Falkreath - Pinewatch Addon.esp
 *Redbag's Falkreath - Pinewatch - Book Covers Patch.esp
-*Unmarked Locations Pack - All In One.esp
-*ULP AIO - Sheogorath Statue Addon.esp
-*ULP AIO - Hircine Statue Addon.esp
-*Unmarked Locations AIO - Alpine Forest Patch.esp
-*JKs Raven Rock - Unmarked Locations Pack AIO patch.esp
-*CFTO.esp
-*CFTO - CC Fishing patch.esp
-*Modpocalypse NPCs (v3) Carriage and Ferry Travel Overhaul.esp
 *Snazzy Diverse Carriages - BOS.esp
 *Carriage Drivers - New Clothes by Xtudo.esp
 *Ferrymen - New Outfits by Xtudo.esp
-*FairRebalancingOfTransitTariffs.esp
-*Lux Via - CFTO patch.esp
-*JKs Castle Volkihar - CFTO patch.esp
-*Ivy Riften Docks Overhaul - CFTO Patch.esp
-*TGC Winterhold - CFTO patch.esp
-*JKs Solitude Outskirts - CFTO patch.esp
 *WaitCarriageInns.esp
-*CarriageAndStableDialogues - CFTO Patch.esp
-*Ryns Whiterun City Limits - CFTO Patch.esp
-*ETaC - Complete CFTO Patch.esp
+*Revoiced WaitCarriageInns.esp
 *Missile IED Meshes.esp
 *XPMSE.esp
 *Racial Body Morphs.esp
@@ -1518,9 +1365,14 @@
 *CBBE 3BA Creation Club.esp
 *Imperial Armors and Weapons Retexture SE - Penitus Pants.esp
 *OBody.esp
+*BretonNPCsHaveElvenEars.esp
 *Slof's Fluffy Khajiit Tails.esp
+*EnhancedKhajiit_feet.esp
+*smp beast tail.esp
 *KhajiitCharGenExtended.esp
-*TerresKhajiitTextures.esp
+*KhajiitSMPTailNormalsFix.esp
+*argonianchargen.esp
+*BeastHHBB.esp
 *BosmersHaveAntlers.esp
 *CuyiAntlers.esp
 *GoamElvenEarsRedone.esp
@@ -1596,89 +1448,49 @@
 *SaviorsHideReplacer2.esp
 *man_clavMask.esp
 *DIS_RealisticArmor.esp
+*1GuarfArmor.esp
+*DIS_Heavy_Legion.esp
 *Believable weapons.esp
 *JS Unique Utopia SE - Daggers - Johnskyrim.esp
 *Angi's Unique Practice Arrows.esp
 *Injected Animated Armoury - Keywords.esp
 *NewArmoury.esp
-*Animated Armoury - OWL Integration.esp
-*PoE-AnimatedArmory-Patch.esp
-*JK's Fort Dawnguard IFD - New Armoury Patch.esp
 *Snazzy Interiors - JKs Palace of the Kings - Animated Armoury patch.esp
 *JKs Mistveil Keep - Animated Armory Patch.esp
 *JKs BPT - Animated Armoury patch.esp
 *TGC Winterhold - Animated Armoury patch.esp
 *Grand Solitude - Animated Armoury patch.esp
-*JKs CoW - OCW - Animated Armoury Patch.esp
+*JKs College of Winterhold - Animated Armory Patch.esp
+*JKs Dark Brotherhood Sanctuary - Animated Armoury patch.esp
 *JKs Haelgas Bunkhouse - Animated Armory Patch.esp
 *PrvtI_ArgonianWeapons.esp
 *Prvti_AshenArmory.esp
+*MoonstoneWeaponry.esp
+*Prvti_MoonstoneArmory.esp
+*PrvtI_SaintsSeducersArmory.esp
+*PrvtI_SSA_SEC_Patch.esp
 *InsanitySilverBow.esp
-*Open World Loot - Silver Bow.esp
-*1GuarfArmor.esp
-*DIS_Heavy_Legion.esp
-*Children Clothes Variations.esp
-*ColovianNobleClothes.esp
-*ksssl_dbgc.esp
+*JKs-ClefJs Fort Dawnguard - Animated Armoury patch.esp
 *ksssl_hpos.esp
-*LDDs_LiliCollection_SMP.esp
 *Threads of the North - High Priests of Skyrim Patch.esp
 *kco_mct.esp
-*kco_stw.esp
 *Threads of the North - Merchantress Outfits Patch.esp
 *Armors of the Velothi.esp
+*1AncientImperial.esp
+*Mera.esp
 *AOTV_Beast_Helms.esp
 *Armors of the Velothi Pt2.esp
-*KamaliInvaderArmor.esp
-*1AncientImperial.esp
 *BarbarianSteelArmor.esp
-*Mera.esp
-*[FB] Bishop Armor.esp
-*[Tofi] Blued Armour.esp
-*Bosmeri Swallowtail.esp
-*CarminewindVesture.esp
-*ColdharbourExecutionerArmor.esp
 *Cultural Bards.esp
-*CompanionsArmorRedone.esp
-*(SmolSaltLemon) Dark Apprentice.esp
-*[FB] Dread Sovereign Armor.esp
-*fxtElvenArmorExpansion.esp
-*fxtElvenSilver.esp
-*LEITEUHTElves.esp
-*_Fuse00_ArmorHelga.esp
-*[FB] Kestrel Armor.esp
-*GVLT_Gryphonknight.esp
-*[Tofi]Hunter_Armor.esp
-*[FB] Master Thief Armor.esp
-*Kad_MoonMonkRobes.esp
-*Tamrielic Distribution - Moon Monk Amulet.esp
-*Tamrielic Distribution - Moon Monk's Robes.esp
-*Nord Tribal Armor.esp
 *_Fuse00_ArmorCallisto.esp
-*Obi's Abyss Armor.esp
-*[Tofi] Rangers Armor.esp
-*ZerofrostRedHoodArmor.esp
+*LEITEUHTElves.esp
 *NW_Steel_Plate_Armors.esp
-*[FB] Sellsword Armor.esp
-*Shanoa Armor.esp
 *ShatteredRoyalArmor.esp
-*ufokReinforcedLeatherArmour.esp
-*Ulags Legacy.esp
-*Vampire Armor Expansion.esp
 *Valenwood Ranger Armor.esp
-*[FB] Viper Armor.esp
-*zerofrostThalmorRemade.esp
-*[ELLE] Apothecary.esp
-*[ELLE] Apothecary - DLH patch by Xtudo.esp
-*[ELLE] Dilirogue.esp
-*[ELLE] Kambi.esp
-*[ELLE] Lastriem.esp
-*[ELLE] Mageali.esp
-*[ELLE] Sol.esp
+*(SmolSaltLemon) Wine Duchess.esp
 *Cloaks&Capes.esp
 *Cloaks&Capes - Bottled Fur.esp
 *Kad_AkaviriHats.esp
-*Tamrielic Distribution - Akaviri Hats Pack.esp
 *BoxtonCloak.esp
 *FaceMasksOfSkyrim.esp
 *evgnnsmpaccessories.esp
@@ -1724,24 +1536,20 @@
 *TKDodgeAddon.esp
 *WadeInWater.esp
 *WadeInWaterRedone.esp
-*Chocolate Poise - Reforged.esp
 *BloodSkaalMCO.esp
 *Smooth Moveset.esp
 *For Honor in Skyrim.esp
 *For Honor Balance Patch.esp
 *Reforged Directional Combat.esp
 *For Honor Reforged - Removed Effects Patch.esp
-*Water for ENB (Shades of Skyrim).esp
-*Water for ENB - Patch - JKs Bannered Mare.esp
-*Water for ENB - Patch - Atlas Map Markers.esp
-*Water for ENB - Patch - JK's Candlehearth Hall.esp
-*Water for ENB - Patch - JK's Solitude Outskirts.esp
-*Water for ENB - Patch - JK's The Winking Skeever.esp
 *WAVY Waterfalls Effect.esp
 *Natural Waterfalls - Sounds.esp
-*Natural Waterfalls - Water for ENB Patch (Shades of Skyrim).esp
 *Babbling Brooks - A Water Audio Overhaul.esp
-*Ivy Riverwood Overhaul - ETAC Complete - Water for ENB - Patch.esp
+*Water for ENB - Patch - Beyond Skyrim.esp
+*Water for ENB - Patch - JK's Candlehearth Hall.esp
+*Water for ENB - Patch - JK's The Winking Skeever.esp
+*Water for ENB - Patch - Atlas Map Markers.esp
+*Water for ENB - Patch - JKs Bannered Mare.esp
 *Embers XD.esp
 *Embers XD - Fire Magick Add-On.esp
 *Embers XD - Patch - JK's Belethor's General Goods.esp
@@ -1755,9 +1563,10 @@
 *Snazzy Interiors - Frostfruit Inn - Embers XD patch.esp
 *Snazzy Interiors - Dawnstar AIO - Embers XD patch.esp
 *Snazzy Proudspire Manor - Embers XD patch.esp
+*Snazzy Interiors - Markarth AIO - Embers XD patch.esp
+*JKs-ClefJs Fort Dawnguard - Embers XD patch.esp
 *Ivy Riverwood Overhaul - Embers XD Patch.esp
 *JKs Castle Volkihar - Embers XD patch.esp
-*JK's Fort Dawnguard IFD - Embers XD Patch.esp
 *COTN Falkreath - Embers XD Patch.esp
 *COTN Falkreath - Snazzy Interiors Falkreath AIO + Embers XD patch.esp
 *JKs Candlehearth Hall - Embers XD Patch.esp
@@ -1767,8 +1576,8 @@
 *JKs Mistveil Keep - Embers XD Patch.esp
 *JKs Pawned Prawn - Embers XD Patch.esp
 *JKs Ragged Flagon - Embers XD Patch.esp
+*Great Town of Shor's Stone - Embers XD [XD ESP] Patch.esp
 *Gonz - Stonehills ReRe - Embers XD.esp
-*RedBag's Shor's Stone - Embers XD.esp
 *Lyras Slumber - Embers XD patch.esp
 *TGCotN Winterhold - Embers XD patch.esp
 *JKs Hags Cure - Embers XD Patch.esp
@@ -1815,10 +1624,6 @@
 *Lux Orbis - Tundra Homestead Tweaks and Enhancements patch.esp
 *Lux Orbis - Embers XD patch.esp
 *Lux Orbis - Daedric Shrines AiO Patch.esp
-*Lux Orbis - JK's College patch.esp
-*Lux Orbis - JK's College OCW patch.esp
-*Imperial Castles of Skyrim- Lux Orbis patch.esp
-*Lux Orbis - Medieval Towers patch.esp
 *Lux Orbis - Ryn's Western Watchtower.esp
 *Lux Orbis - Valtheim 2.0 ESL patch.esp
 *Lux Orbis - JK's Bannered Mare patch.esp
@@ -1830,32 +1635,34 @@
 *Lux Orbis - JK's Bards College patch.esp
 *Lux Orbis - JK's Winking Skeever patch.esp
 *Lux Orbis - Katana Follower.esp
-*Skyfalls BP Courtyard - Lux Orbis patch.esp
-*Skyfalls BP Courtyard - JKs BPT - Lux Orbis Patch.esp
-*Lux Orbis - Immersive Fort Dawnguard patch.esp
-*JKs Fort Dawnguard IFD - Lux Orbis patch.esp
-*Snazzy Interiors - Riften AIO - Lux Orbis patch.esp
-*Snazzy Black Briar Lodge - Lux Orbis patch.esp
-*Snazzy Interiors - Sarethi Farm - Lux Orbis patch.esp
-*Snazzy Honeyside - Lux Orbis patch.esp
 *Lux Orbis - Alternate Perspective.esp
 *Lux Orbis - JK's Bee and Barb patch.esp
 *Lux Orbis - JK's Mistveil Keep patch.esp
 *Lux Orbis - JK's Raven Rock patch.esp
 *Lux Orbis - JK's Tel Mithryn patch.esp
+*Lux Orbis - JK's College patch.esp
 *Lux Orbis - Markarth City of Stone patch.esp
 *Lux Orbis - Skaal Village Overhaul.esp
-*Lux Orbis - ETaC Complete patch.esp
-*Ivy Riverwood Overhaul - ETAC Complete - Lux Orbis Patch.esp
+*Lux Orbis - Great Town of Shor's Stone patch.esp
 *Lux Orbis - COTN Falkreath patch.esp
-*COTN Falkreath Center Tree Replacer - Lux Orbis Patch.esp
 *Lux Orbis - COTN Falkreath Center Tree Replacer.esp
 *Lux Orbis - Missile Riverwood Docks Patch.esp
 *Lux Orbis - Embershard patch.esp
+*Alternative Riften - Lux Orbis - Patch.esp
+*COTN Falkreath Center Tree Replacer - Lux Orbis Patch.esp
+*Ivy Riverwood Overhaul - Lux Orbis Patch.esp
+*Ivy Riften Docks Overhaul - Lux Orbis Patch.esp
 *Ivarstead Well Addon - Lux Orbis Patch.esp
 *Ivarstead Well Addon - The Great Town of Ivarstead - Lux Orbis Patch.esp
-*Ivy Riften Docks Overhaul - Lux Orbis Patch.esp
-*Alternative Riften - Lux Orbis - Patch.esp
+*Skyfalls BP Courtyard - Lux Orbis patch.esp
+*Skyfalls BP Courtyard - JKs BPT - Lux Orbis Patch.esp
+*Snazzy Morthal Jarl's Longhouse - Lux Orbis patch.esp
+*Snazzy Interiors - Riften AIO - Lux Orbis patch.esp
+*Snazzy Black Briar Lodge - Lux Orbis patch.esp
+*Snazzy Interiors - Sarethi Farm - Lux Orbis patch.esp
+*Snazzy Honeyside - Lux Orbis patch.esp
+*Snazzy Honeyside - Ivy Riften Docks Overhaul + Lux Orbis patch.esp
+*Snazzy Dawnstar Jarl's Longhouse - Lux Orbis patch.esp
 *JKs Solitude Outskirts - Lux Orbis patch.esp
 *Lux Orbis - Solitude Docks Updated patch.esp
 *JKs Markarth Outskirts - Lux Orbis patch.esp
@@ -1865,17 +1672,16 @@
 *Lux Orbis - The Great City of Winterhold V4 patch.esp
 *Lux Orbis - TGCotN Winterhold patch.esp
 *Lux Orbis - Great Town of Karthwasten patch.esp
-*Great Town of Karthwasten - ETaC Complete + Lux Orbis patch.esp
 *Nightgate - Lux Orbis - Patch.esp
 *Lux Orbis - JK's Nightgate Inn patch.esp
 *Lux Orbis - Nightgate - JK's Nightgate Patch.esp
-*Lux Orbis - RedBag's Shor's Stone patch.esp
 *Lux Orbis - Great Village of Old Hroldan patch.esp
 *Lund's Hamlet - Lux Orbis - Patch.esp
 *Lux Orbis - Ryn's Standing Stones patch.esp
 *Lux Orbis - Great Town of Ivarstead patch.esp
 *Lux Orbis - Great Village of Kynesgrove patch.esp
-*Lux Orbis - ETAC Complete + TGV Kynesgrove Patch.esp
+*Lux Orbis - ClefJ 's Fort Dawnguard patch.esp
+*Lux Orbis - ClefJ JK's Fort Dawnguard patch.esp
 *Redwater Den - Lux Orbis Patch.esp
 *Ivy Stendarrs Beacon Overhaul - Lux Orbis Patch.esp
 *Ivy - Whiterun - Well Overhaul - Lux Orbis Patch.esp
@@ -1888,6 +1694,7 @@
 *RB- Bear Cave Mill Addon - Lux Orbis.esp
 *AP Sev Cut - Lux Orbis Patch.esp
 *Lyras Slumber - Lux Orbis patch.esp
+*Lux Orbis - Wintersun patch.esp
 *Lux Orbis - Gonz Stonehills ReRe.esp
 *Lux Orbis - Caves of Morrowind patch.esp
 *Lux Orbis - RBR - CC - Barley Dark Farm patch.esp
@@ -1913,11 +1720,10 @@
 *Lux Orbis - Auri Song of the Green.esp
 *Lux Orbis - Remiel patch.esp
 *Lux Orbis - Whiterun City Limits patch.esp
-*Lux Orbis - Wintersun patch.esp
 *Lux Orbis - Capital Windhelm Expansion patch.esp
-*Lux Orbis - Capital Windhelm Bridge Revived patch.esp
 *Lux Orbis - 3DNPC patch.esp
 *Lux Orbis - Capital Whiterun patch.esp
+*Ryns Whiterun City Limits - Lux Orbis + CWE Patch.esp
 *Iyres Whiterun Gazebo - Capital Whiterun - Lux Orbis combo patch.esp
 *Lux Orbis - Capital Whiterun City Limits patch.esp
 *Lux Orbis - Roastlawyer's Restored WR Defences Patch.esp
@@ -1927,7 +1733,6 @@
 *Ashe - Lux Orbis Patch.esp
 *Lux.esp
 *Lux - USSEP patch.esp
-*Helios_Lux.esp
 *Lux - Hendraheim patch.esp
 *Lux - Hendraheim TnE patch.esp
 *Lux - Umbra CC.esp
@@ -1959,19 +1764,15 @@
 *Lux - The Cause patch.esp
 *Lux - Vigil Enforcer CC.esp
 *Lux - Alternate Perspective.esp
-*Lux - Wintersun patch.esp
 *Lux - Daedric Shrines AiO Patch.esp
 *Lux - Capital Whiterun patch.esp
-*Lux - Embershard 2.0 Patch.esp
 *Lux - JK's Arcadia's Cauldron patch.esp
 *Lux - JK's Bannered Mare patch.esp
 *Lux - JK's Belethor's General Goods patch.esp
 *Lux - JK's Warmaidens patch.esp
 *Lux - JK's Dragonsreach patch.esp
 *Lux - Tools of Kagrenac patch.esp
-*Helios_Lux_ JK's Dragonsreach.esp
 *Lux - Katana Follower.esp
-*Lux - Embershard patch.esp
 *Lux - JK's Jorrvaskr patch.esp
 *Lux - JK's Riverwood Trader patch.esp
 *Lux - JK's Septimus Signus Outpost patch.esp
@@ -1987,51 +1788,48 @@
 *Lux - JK's Elgrims Elixirs patch.esp
 *Lux - JK's Bee and Barb patch.esp
 *Lux - JK's Haelga's Bunkhouse patch.esp
-*Helios_Lux_JK's Haelga Bunkhouse.esp
 *Lux - JK's Mistveil Keep patch.esp
-*Helios_Lux_ JK's Mistveil Keep.esp
 *Lux - JK's Pawned Prawn patch.esp
 *Lux - JK's Ragged Flagon patch.esp
 *Lux - JK's Temple of Mara patch.esp
 *Lux - JK's Blue Palace patch.esp
 *Lux - Blue Palace Terrace patch 3.esp
 *Lux - JK's Blue Palace Terrace patch.esp
-*Helios_Lux_JK's Blue Palace Terrace.esp
 *Lux - JK's Arnleif and Sons Trading Company patch.esp
 *Lux - JK's Blood Inn patch.esp
 *Lux - JK's Temple of Dibella patch.esp
 *Lux - JK's The Hag's Cure patch.esp
 *Lux - JK's Understone Keep patch.esp
-*Lux - Immersive Fort Dawnguard patch.esp
 *Lux - JK's Fort Dawnguard patch.esp
+*Lux - JK's College patch.esp
+*Lux - ClefJ's Fort Dawnguard patch.esp
+*Lux - ClefJ JK's Fort Dawnguard patch.esp
 *Lux - Ryn's Western Watchtower patch.esp
-*Lux - JK's Fort Dawnguard IFD patch.esp
 *Lux - Eli Skaal Village patch.esp
 *Lux - JK's Raven Rock patch.esp
 *Lux - Redwater Brewery patch.esp
 *Snazzy Interiors - Raven Rock AIO - Lux patch.esp
 *JKs Raven Rock - Snazzy Raven Rock AIO + Lux patch.esp
 *Lux - JK's Tel Mithryn patch.esp
-*Lux - OCW College.esp
-*Lux - JK's College patch.esp
-*Lux - JKs College - OCW.esp
 *Lux - TGCotN Winterhold V4 patch.esp
-*Lux - ETaC Complete Patch.esp
 *Lux - Granite Hill Cut Content Restoration patch.esp
 *Lux - COTN Falkreath patch.esp
 *Lux - COTN Falkreath - Snazzy Interiors Falkreath AIO patch.esp
 *Lux - Great Village of Ivarstead patch.esp
 *Lux - Solitude Docks patch.esp
 *Lux - Great Village of Karthwasten patch.esp
-*Great Town of Karthwasten - ETaC Complete + Lux patch.esp
+*Lux - Great Village of Shor's Stone patch.esp
 *Lux - Great Village of Kynesgrove patch.esp
 *Lux - MorrowindUsesDrams patch.esp
 *Lux - Redoran's Retreat patch.esp
 *JKs Solitude Outskirts - Lux patch.esp
-*Snazzy Interiors - Morthal AIO - Lux patch.esp
 *JKs Solitude Outskirts - Solitude Docks Updated + Lux patch.esp
 *JKsGGs Thieves Guild HQ - Lux patch.esp
+*Sjolthryn - Lux Patch.esp
 *Solstheim Abandoned Lodge - Lux Patch.esp
+*Snazzy Interiors - Morthal AIO - Lux patch.esp
+*Snazzy Morthal Jarl's Longhouse - Lux patch.esp
+*Snazzy Dawnstar Jarl's Longhouse - Lux patch.esp
 *Snazzy Drelas Cottage - Lux patch.esp
 *Snazzy Interiors - Dawnstar AIO - Lux patch.esp
 *Snazzy Interiors - Frostfruit Inn - Lux patch.esp
@@ -2062,31 +1860,31 @@
 *Snazzy Grand Solitude - Lux patch.esp
 *Lux - Auri Song of the Green patch.esp
 *Lux - Auri's fancy pod patch.esp
+*Lux - Miasma patch.esp
 *Lux - Lucien.esp
 *Lux - Abandoned Prison Start patch.esp
 *Lux - Reimperialized Abandoned Prison Patch.esp
 *Lux - JK's Angelines Aromatics patch.esp
 *Lux - JK's Bards College patch.esp
 *Lux - Grand Solitude + JKs Bards College patch.esp
-*Helios_Lux_JK's Bards College.esp
 *Lux - JK's Bits and Pieces patch.esp
 *Lux - JK's Radiant Raiment patch.esp
 *Lux - JK's Winking Skeever patch.esp
-*Helios_Lux_JK's Winking Skeever.esp
 *Lux - Ryn's Sven's House patch.esp
 *Lux - Ryn's Gerdur's House patch.esp
 *Lux - JK's Sleeping Giant inn patch.esp
 *Lux - Broken Fang Patch.esp
 *Lux - Siege at Icemoth patch.esp
 *Lux - Remiel patch.esp
+*Lux - Wintersun patch.esp
 *Ivy Riverwood Overhaul - Lux Patch.esp
+*Ivy Riverwood Overhaul - Lux CS Patch.esp
 *Ivy Riverwood Overhaul - Jk's Sleeping Giant Inn - Lux Patch.esp
 *Nightgate - Lux - Patch.esp
 *Lux - Winter Cove patch.esp
 *Lux - JK's High Hrothgar patch.esp
 *Lux - JK's Nightgate Inn patch.esp
 *Lux - Nightgate - JK Nightgate Combo Patch.esp
-*Lux - RedBag's Shor's Stone patch.esp
 *Lux - Great Village of Old Hroldan patch.esp
 *Lux - Gonz Stonehills ReRe.esp
 *Lund's Hamlet - Lux - Patch.esp
@@ -2099,6 +1897,7 @@
 *Lux - Innocence Lost USSEP patch.esp
 *Water for ENB - Patch - Lux - JKs Ragged Flagon.esp
 *Lux - WindhelmSSE patch.esp
+*Lux - Vigilant patch.esp
 *Lux - Sirenroot patch.esp
 *Lux - Sirenroot - C.O.I.N. Patch.esp
 *Lux - The Frozen Heart ksws07 patch.esp
@@ -2111,18 +1910,19 @@
 *Lux - Fort Greymoor Patch.esp
 *Lux - Halted Stream Patch.esp
 *Lux - Redorans Retreat Patch.esp
-*Lux - Robbers Gorge Patch.esp
 *Lux - Shimmermist Patch.esp
 *Lux - Silent Moons Camp Patch.esp
 *Lux - Sunderstone Patch.esp
 *Lux - Swindler Den Patch.esp
 *Lux - Skybound Patch.esp
+*Lux - Robbers Gorge Patch.esp
 *Lux - Snozz Silent Moons patch.esp
 *Lux - Snozz Swindlers Den patch.esp
 *Lux - White River Watch patch.esp
 *Lux - Mirele Bismath Reborn.esp
 *Lux - Nightgate Inn patch.esp
 *Lux - Ryn's Whiterun City Limits patch.esp
+*DWS_Image Space.esp
 *Northern Roads.esp
 *Northern Road - Fixes.esp
 *Northern Concept - Northern Roads.esp
@@ -2132,15 +1932,12 @@
 *Northern Roads - PBR.esp
 *Vanaheimr - Northern Roads - PBR.esp
 *Northern Roads - CC Saints and Seducers patch.esp
-*Nature of the Wild Lands - Northern Roads Patch.esp
-*Northern Roads - Aspens Ablaze Patch.esp
 *Northern Roads - CC The Cause patch.esp
 *Northern Roads - CC Fishing patch.esp
 *Northern Roads - CC Farming patch.esp
 *Northern Roads - CC Myrwatch patch.esp
 *Northern Roads - CC Tundra Homestead patch.esp
 *Northern Roads - Lux Via patch.esp
-*Northern Roads - CFTO patch.esp
 *Northern Roads - AI Overhaul patch.esp
 *Northern Roads - Interesting NPCs 3DNPC patch.esp
 *Northern Roads - Lux Orbis Patch.esp
@@ -2156,15 +1953,11 @@
 *Northern Roads - Grand Solitude patch.esp
 *Northern Roads - JKs Solitude Outskirts + Solitude Docks + Grand Solitude patch.esp
 *Northern Roads - RYFTEN Down patch.esp
-*Northern Roads - Water for ENB (Shades of Skyrim) patch.esp
-*Northern Roads - ETaC Complete patch.esp
-*Northern Roads - ETaC Complete + CC Farming patch.esp
 *Northern Roads - COTN Falkreath Patch.esp
 *Northern Roads - Watchman's Whiterun Secondary Locations patch.esp
 *Northern Roads - Mirele Bismath Reborn Patch.esp
 *Northern Roads - Vigilant patch.esp
 *Northern Roads - Ashe patch.esp
-*Lund's Hamlet - ETAC Complete - Northern Roads - Patch.esp
 *Northern Roads - TGCotN Winterhold patch.esp
 *Northern Roads - Ryn's Western Watchtower patch.esp
 *Northern Roads - Alternate Perspective Patch.esp
@@ -2177,20 +1970,18 @@
 *Ivarstead Well Addon - Northern Road - The Great Town of Ivarstead (Stone) patch.esp
 *Northern Roads - TGT Ivarstead (stone) + AI Overhaul patch.esp
 *Northern Roads - The Great Town of Karthwasten patch.esp
-*Northern Roads - TGT Karthwasten + ETaC Complete patch.esp
 *Nightgate - Northern Roads - Patch.esp
 *Nightgate - JK + NR - Patch.esp
 *Northern Roads - Ryn's Standing Stones patch.esp
-*Northern Roads - RedBag's Shor's Stone patch.esp
 *Northern Roads - The Great Village of Old Hroldan patch.esp
 *Lund's Hamlet - Northern Roads - Patch.esp
 *Northern Roads - The Great Village of Kynesgrove patch.esp
-*Northern Roads - TGV Kynesgrove - ETaC Complete Patch.esp
 *Northern Roads - Half-Moon Mill COTNed patch.esp
 *Northern Roads - Ryn's Farms patch.esp
 *Northern Roads - Ryn's Standing Stones + Ryn's Farms patch.esp
 *Northern Roads - Lux Via - Ryn's Farms.esp
 *Northern Roads - Snozz's Valtheim patch.esp
+*Alpine Forest - Northern Road Patch.esp
 *Gonz - POITundra08 - Northern Roads Patch.esp
 *Gonz - POI19 - Northern Road Patch.esp
 *Gonz - POIPF13 - Northern Road Patch.esp
@@ -2204,9 +1995,10 @@
 *Northern Roads - Lux Via - Capital Windhelm Expansion patch.esp
 *Northern Roads - Capital Windelm Expansion + JKs New Gnisis Cornerclub patch.esp
 *RiverwoodEdge - Northern Roads patch.esp
-*Ivy Riverwood Overhaul - ETAC Complete - Northern Road Patch.esp
-*Ivy Riverwood Overhaul - ETAC Complete - Riverwood Docks - NR Patch.esp
-*Ivy Riverwood Overhaul - ETAC Complete - Northern Roads - RiverwoodEdge Patch.esp
+*Ivy Riverwood Overhaul - Northern Road Patch.esp
+*Ivy Riverwood Overhaul - Riverwood Docks - Northern Road Patch.esp
+*Ivy Riverwood Overhaul - Riverwood Edge - Northern Roads Patch.esp
+*Northern Roads - The Great Town of Shor's Stone patch.esp
 *Northern Roads - Watchman's Whiterun Secondary Locations + RBR Barley Dark Farm Patch.esp
 *Northern Roads - Kaidan Revoiced patch.esp
 *Northern Roads - Snozz's Fort Dunstad patch.esp
@@ -2219,54 +2011,72 @@
 *Northern Roads - Capital WR Expansion and Restored WR Defences Combo Patch.esp
 *Northern Roads - Restored WR Defences and Ryn's Whiterun City Limits Patch.esp
 *Riverside Treehouse - Northern Roads patch.esp
-*sweepingOrganizesStuff.esp
-*TheRealSnowRockFix.esp
-*Threads of the North - Master Patch.esp
-*Lumina - iTweaks.esp
+*Water for ENB (Shades of Skyrim).esp
+*Water for ENB - Patch - JK's Solitude Outskirts.esp
+*Natural Waterfalls - Water for ENB Patch (Shades of Skyrim).esp
+*Grand Solitude - Water for ENB (Shades of Skyrim) patch.esp
+*Lux - Water for ENB patch.esp
+*Lux - Water for ENB (Shades of skyrim) patch.esp
 *Lumina - Grass Mix.esp
+*Lumina - iTweaks.esp
+*Lumina - Classes.esp
 *Lumina - Music Patch.esp
+*Lumina - Encounter Zone Master Patch.esp
 *Lumina - Locked Chest has Keys Master Patch.esp
+*Lumina - Threads of the North Master Patch.esp
 *Lumina - Thieves Guild Plus Plus Master Patch.esp
+*Lumina - Missives - Boards Redo Conflict Resolution.esp
 *Lumina - Ingestible Master Patch.esp
+*Lumina - Atlas Map Marker Mater Patch.esp
 *Lumina - 3DNPC Master Patch.esp
 *Lumina - Vigilant Master Patch.esp
 *Lumina - Hanging Moss Remover.esp
 *Lumina - Bandit Expansion Master Patch.esp
-*Lumina - Alternate Perspective Tweaks.esp
 *Lumina - Dragon Bridge Master.esp
-*Lumina - Expanded Towns and City Master Patch.esp
 *Lumina - Falkreath Master Patch.esp
+*Lumina - Great Town of Shor Master Patch.esp
+*Lumina - Markarth Master Patch.esp
+*Lumina - Morthal Master Patch.esp
+*Lumina - Riften Master Patch.esp
 *Lumina - Solitude Master Patch.esp
+*Lumina - Solstheim Master Patch.esp
 *Lumina - Whiterun Master Patch.esp
+*Lumina - Winterhold Master Patch.esp
 *Lumina - Windhelm Master Patch.esp
 *Lumina - Worldspace Edits Patch.esp
-*Lumina - OWL Master Patch.esp
+*Lumina - Alternate Perspective Tweaks.esp
 *Lumina - Dragon Master Patch.esp
 *Lumina - Magic Master Patch.esp
 *Lumina - Giants Master Patch.esp
+*Lumina - Lock Picking Redone.esp
 *Lumina - Animals Master Patch.esp
-*Lumina - Draugr Master Patch.esp
-*Lumina - Tamrielic Distribution Master Patch.esp
-*Lumina - CC Master Patch.esp
-*Lumina - Armor Weapns and NPC Master Patch.esp
-*Lumina - Weapons & Staves.esp
-*Lumina - Vampire Master Patch.esp
+*Lumina - Armors & Weapons Patch.esp
+*Lumina - Bandits & Vagrants Patch.esp
 *Lumina - Follower Master Patch.esp
-*Lumina - Encounter Zone Master Patch.esp
+*Lumina - Distribution Patch.esp
+*Lumina - Vampire & Werewolf Patch.esp
+*Lumina - Containers Master Patch.esp
 *Lumina - Master Patch.esp
+*Lumina - Hand to Hand.esp
+*Lumina - Disabled Reference Integrity Fix.esp
+*Lumina - Artifacts of Skyrim.esp
+*Lumina - NPC Conflict Resolution.esp
 *Lumina - Start Up.esp
-*Lumina - Reference Fix.esp
-*Lumina - Worldspace Records.esp
+*Lumina - Seam Patch.esp
+*Lumina - Worldspace and Cell Conflict Resolution.esp
 *Lumina - Weather Master Patch.esp
-*Synthesis - High Poly Head Fix.esp
+*Lumina - NPC Merge Output.esp
+*Synthesis - Gameplay & Character Fix.esp
 *Synthesis - World Fixes.esp
 *Synthesis - Blacksmith Forge Water.esp
+*LandscapeFixer.esp
 *PG_1.esp
 *DynDOLOD.esp
 *Occlusion.esp
 *FWMF for Fantasy Paper Maps.esp
 *Apocrypha Paper Map for FWMF.esp
 *Blackreach Paper Map for FWMF.esp
+*Beyond Bruma by Mirhayasu for FWMF.esp
 *Deepwood Vale Paper Map for FWMF.esp
 *Dayspring Canyon Paper Map for FWMF.esp
 *DLC1MapMarkerEnabler.esp
